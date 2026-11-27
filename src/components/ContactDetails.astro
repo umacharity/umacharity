@@ -1,0 +1,41 @@
+---
+import { getSettings, getUi, isReal, type Lang } from '../lib/site';
+import T from './T.astro';
+import LinkOrTodo from './LinkOrTodo.astro';
+
+interface Props { lang: Lang; compact?: boolean }
+const { lang, compact = false } = Astro.props;
+const ui = await getUi(lang);
+const s = await getSettings();
+const notNone = (v?: string) => !!v && v.trim().toLowerCase() !== 'none';
+const emails = s.emails.filter((e) => notNone(e.address));
+const phone = notNone(s.phone) ? s.phone! : null;
+---
+<ul class="contact-list">
+  {emails.map((e) => (
+    <li>
+      <span class="contact-list__label">{e.label}:</span>{' '}
+      {isReal(e.address) ? <a href={`mailto:${e.address}`}>{e.address}</a> : <T value={e.address} compact={compact} />}
+    </li>
+  ))}
+  {phone && (
+    <li>
+      {isReal(phone) ? <a href={`tel:${phone.replace(/\s+/g, '')}`}>{phone}</a> : <T value={phone} compact={compact} />}
+    </li>
+  )}
+</ul>
+{s.social.length > 0 && (
+  <ul class="social-list" aria-label={ui.followUs}>
+    {s.social.map((link) => (
+      <li>
+        {isReal(link.url) ? (
+          <LinkOrTodo href={link.url} external><T value={link.platform} compact /></LinkOrTodo>
+        ) : (
+          <>
+            <T value={link.platform} compact={compact} /> <T value={link.url} compact={compact} />
+          </>
+        )}
+      </li>
+    ))}
+  </ul>
+)}

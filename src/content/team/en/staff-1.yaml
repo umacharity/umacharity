@@ -1,0 +1,8 @@
+name: "{{TODO:team.staff1.name | Name of a staff member, with their permission to appear | Full name | charity}}"
+role: "{{TODO:team.staff1.role | Job title | Up to 6 words | charity}}"
+group: "staff"
+bio: "{{TODO:team.staff1.bio | Short biography | 40 to 60 words | charity}}"
+photo:
+  src: "{{IMG:team.staff1.photo | Head-and-shoulders photo, with consent | 600 × 600 px, square | charity}}"
+  alt: "{{TODO:team.staff1.photo.alt | Alt text for the photo, e.g. the person name | Up to 10 words | charity}}"
+order: 1

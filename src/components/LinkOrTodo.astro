@@ -1,0 +1,11 @@
+---
+// A link whose URL may still be a placeholder. Shows the placeholder box instead of a broken link.
+import { asPlaceholder } from '../lib/todo.mjs';
+import Placeholder from './Placeholder.astro';
+interface Props { href: string; class?: string; compact?: boolean; external?: boolean }
+const { href, class: cls, compact = false, external = false } = Astro.props;
+const p = asPlaceholder(href);
+---
+{p ? <Placeholder p={p} compact={compact} /> : (
+  <a href={href} class={cls} {...(external ? { rel: 'noopener' } : {})}><slot /></a>
+)}

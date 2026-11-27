@@ -1,0 +1,53 @@
+---
+import { getSettings, getUi, localePath, isReal, type Lang } from '../lib/site';
+import T from './T.astro';
+import LinkOrTodo from './LinkOrTodo.astro';
+import ContactDetails from './ContactDetails.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ui = await getUi(lang);
+const s = await getSettings();
+const p = (path: string) => localePath(lang, path);
+const year = new Date().getFullYear();
+const showCompany = !isReal(s.companyNumber) || s.companyNumber.trim().toLowerCase() !== 'none';
+---
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <section aria-labelledby="footer-about">
+      <h2 id="footer-about" class="site-footer__heading"><T value={s.charityName} compact /></h2>
+      <p><T value={s.tagline} compact /></p>
+    </section>
+    <nav aria-labelledby="footer-explore">
+      <h2 id="footer-explore" class="site-footer__heading">{ui.footerExplore}</h2>
+      <ul>
+        <li><a href={p('/about/')}>{ui.navAbout}</a></li>
+        <li><a href={p('/projects/')}>{ui.navProjects}</a></li>
+        <li><a href={p('/resources/')}>{ui.navResources}</a></li>
+        <li><a href={p('/youth-programme/')}>{ui.navYouth}</a></li>
+        <li><a href={p('/news/')}>{ui.navNews}</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="footer-contact">
+      <h2 id="footer-contact" class="site-footer__heading">{ui.footerContact}</h2>
+      <ContactDetails lang={lang} compact />
+      <p><a href={p('/contact/')}>{ui.contactUs}</a></p>
+    </section>
+    <nav aria-labelledby="footer-legal">
+      <h2 id="footer-legal" class="site-footer__heading">{ui.footerLegal}</h2>
+      <ul>
+        <li><a href={p('/privacy/')}>{ui.privacy}</a></li>
+        <li><a href={p('/cookies/')}>{ui.cookies}</a></li>
+        <li><a href={p('/accessibility/')}>{ui.accessibility}</a></li>
+        <li><a href={p('/safeguarding/')}>{ui.safeguarding}</a></li>
+        <li><LinkOrTodo href={s.safeguardingPolicyUrl} compact>{ui.safeguardingPolicy}</LinkOrTodo></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container site-footer__legal">
+    <p>{ui.charityNumberLabel}: <T value={s.charityNumber} compact /></p>
+    {showCompany && <p>{ui.companyNumberLabel}: <T value={s.companyNumber} compact /></p>}
+    <p>{ui.registeredAddressLabel}: <T value={s.registeredAddress} compact /></p>
+    <p>© {year} <T value={s.charityName} compact /></p>
+  </div>
+</footer>

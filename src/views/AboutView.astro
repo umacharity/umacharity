@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import T from '../components/T.astro';
+import Img from '../components/Img.astro';
+import { getPage, getUi, getLocalised, type Lang } from '../lib/site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { data } = await getPage('about', lang);
+const ui = await getUi(lang);
+const team = (await getLocalised('team', lang)).sort((a, b) => a.data.order - b.data.order);
+const staff = team.filter((t) => t.data.group === 'staff');
+const trustees = team.filter((t) => t.data.group === 'trustee');
+const groups = [
+  { id: 'team', title: ui.aboutTeam, intro: data.teamIntro, people: staff },
+  { id: 'trustees', title: ui.aboutTrustees, intro: data.trusteesIntro, people: trustees },
+];
+---
+<BaseLayout title={data.seo.title} description={data.seo.description} lang={lang}>
+  <PageHeader title={ui.navAbout} intro={data.intro} />
+
+  <div class="container prose-layout">
+    <Img image={data.image} ratio="16 / 9" class="wide-media" />
+
+    <section class="section" aria-labelledby="background">
+      <h2 id="background">{ui.aboutBackground}</h2>
+      <T value={data.background} paragraphs />
+    </section>
+
+    <section class="section" aria-labelledby="mission">
+      <h2 id="mission">{ui.aboutMission}</h2>
+      <blockquote class="mission"><T value={data.mission} paragraphs /></blockquote>
+    </section>
+
+    <section class="section" aria-labelledby="values">
+      <h2 id="values">{ui.aboutValues}</h2>
+      <ul class="feature-list" role="list">
+        {data.values.map((v) => (
+          <li><h3><T value={v.title} compact /></h3><p><T value={v.description} /></p></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="objectives">
+      <h2 id="objectives">{ui.aboutObjectives}</h2>
+      <ol class="numbered">
+        {data.objectives.map((o) => <li><T value={o} /></li>)}
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="expertise">
+      <h2 id="expertise">{ui.aboutExpertise}</h2>
+      <ul class="feature-list" role="list">
+        {data.expertise.map((e) => (
+          <li><h3><T value={e.title} compact /></h3><p><T value={e.description} /></p></li>
+        ))}
+      </ul>
+    </section>
+
+    {groups.map((g) => (
+      <section class="section" aria-labelledby={g.id}>
+        <h2 id={g.id}>{g.title}</h2>
+        <T value={g.intro} paragraphs />
+        <ul class="people" role="list">
+          {g.people.map((person) => (
+            <li class="person">
+              {person.data.photo && <Img image={person.data.photo} ratio="1 / 1" class="person__photo" />}
+              <h3 class="person__name"><T value={person.data.name} compact /></h3>
+              <p class="person__role"><T value={person.data.role} compact /></p>
+              <p><T value={person.data.bio} /></p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

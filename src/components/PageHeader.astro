@@ -1,0 +1,13 @@
+---
+import T from './T.astro';
+interface Props { title: string; intro?: string; eyebrow?: string }
+const { title, intro, eyebrow } = Astro.props;
+---
+<header class="page-header">
+  <div class="container">
+    {eyebrow && <p class="page-header__eyebrow">{eyebrow}</p>}
+    <h1><T value={title} compact /></h1>
+    {intro && <div class="page-header__intro"><T value={intro} paragraphs /></div>}
+    <slot />
+  </div>
+</header>

@@ -1,0 +1,26 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import DateText from '../components/DateText.astro';
+import LinkOrTodo from '../components/LinkOrTodo.astro';
+import { getUi, getSettings, type Lang } from '../lib/site';
+
+interface Props { lang: Lang; entry: CollectionEntry<'legal'> }
+const { lang, entry } = Astro.props;
+const ui = await getUi(lang);
+const s = await getSettings();
+const d = entry.data;
+const { Content } = await render(entry);
+---
+<BaseLayout title={d.title} description={d.description} lang={lang}>
+  <PageHeader title={d.title}>
+    <p class="tag">{ui.lastUpdated}: <DateText value={d.lastUpdated} /></p>
+  </PageHeader>
+  <div class="container narrow section">
+    <div class="prose"><Content /></div>
+    {d.slug === 'safeguarding' && (
+      <p><LinkOrTodo href={s.safeguardingPolicyUrl} class="button">{ui.safeguardingPolicy}</LinkOrTodo></p>
+    )}
+  </div>
+</BaseLayout>

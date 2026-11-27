@@ -1,0 +1,12 @@
+---
+// Privacy, cookies, accessibility and safeguarding pages.
+import View from '../views/LegalView.astro';
+import { getLocalised } from '../lib/site';
+
+export async function getStaticPaths() {
+  const entries = await getLocalised('legal', 'en');
+  return entries.map((entry) => ({ params: { legal: entry.data.slug }, props: { entry } }));
+}
+const { entry } = Astro.props;
+---
+<View lang="en" entry={entry} />

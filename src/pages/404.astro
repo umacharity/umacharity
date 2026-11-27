@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUi } from '../lib/site';
+const ui = await getUi('en');
+---
+<BaseLayout title={ui.notFoundTitle} description={ui.notFoundText} noindex>
+  <section class="page-header">
+    <div class="container narrow">
+      <h1>{ui.notFoundTitle}</h1>
+      <p class="page-header__intro">{ui.notFoundText}</p>
+      <p class="button-row">
+        <a class="button" href="/">{ui.notFoundHome}</a>
+        <a class="button button--secondary" href="/resources/">{ui.navResources}</a>
+        <a class="button button--secondary" href="/contact/">{ui.contactUs}</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

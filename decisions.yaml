@@ -1,0 +1,15 @@
+# Decisions the charity needs to make that aren't page content.
+# These aren't shown on the website. They're picked up by `npm run todo` and the launch check,
+# and feed the "Decisions we need from you first" section of the content request.
+# When answered, replace each placeholder with the answer.
+
+language:
+  choice: "{{TODO:language.choice | Is a Welsh-language version of the website needed, now or later? If yes, who will provide the translations? | Yes now, yes later, or no, plus who translates | trustees}}"
+
+decisions:
+  domain: "{{TODO:decisions.domain | Preferred domain names for the website, in order of preference, e.g. a .org.uk and a .cymru option | Up to 3 options | trustees}}"
+  emailAddresses: "{{TODO:decisions.emailAddresses | Which email addresses are wanted (e.g. info, projects, resources) and whether each needs a full mailbox that can send, or just forwarding to an existing inbox | List of addresses with mailbox or forwarding | charity}}"
+  branding: "{{TODO:decisions.branding | Do brand colours, a logo or fonts already exist? If yes, send the files or colour codes. If not, confirm the designer should propose some | Yes with files, or no | charity}}"
+  socialAccounts: "{{TODO:decisions.socialAccounts | Which social media accounts the charity has and wants linked from the website | List of platforms and links | charity}}"
+  participantCount: "{{TODO:decisions.participantCount | Expected number of young people in the pilot, and number of facilitators. This decides which Padlet plan is needed, because the free plan allows only 3 Padlets | Numbers | charity}}"
+  accountOwner: "{{TODO:decisions.accountOwner | Who at the charity will own the accounts (domain, GitHub, Cloudflare, Padlet, form service). Use a shared charity email address, not a personal one | Name, role and shared email | trustees}}"

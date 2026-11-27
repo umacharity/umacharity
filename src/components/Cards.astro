@@ -1,0 +1,77 @@
+---
+// Card grid for projects, resources and news. One component keeps card styling consistent.
+import type { CollectionEntry } from 'astro:content';
+import { getUi, localePath, getCategory, type Lang } from '../lib/site';
+import { plainText } from '../lib/todo.mjs';
+import T from './T.astro';
+import Img from './Img.astro';
+import DateText from './DateText.astro';
+
+type Item =
+  | { type: 'project'; entry: CollectionEntry<'projects'> }
+  | { type: 'resource'; entry: CollectionEntry<'resources'> }
+  | { type: 'news'; entry: CollectionEntry<'news'> };
+
+interface Props { items: Item[]; lang: Lang; headingLevel?: 2 | 3; filterable?: boolean }
+const { items, lang, headingLevel = 3, filterable = false } = Astro.props;
+const ui = await getUi(lang);
+const H = `h${headingLevel}` as 'h2' | 'h3';
+
+const cards = await Promise.all(items.map(async (item) => {
+  if (item.type === 'resource') {
+    const cat = await getCategory(item.entry.data.category, lang);
+    return { ...item, categoryId: item.entry.data.category, categoryName: cat?.data.name ?? '' };
+  }
+  return { ...item, categoryId: '', categoryName: '' };
+}));
+---
+<ul class="card-grid" role="list">
+  {cards.map((c) => {
+    if (c.type === 'project') {
+      const d = c.entry.data;
+      return (
+        <li class="card">
+          <Img image={d.image} ratio="3 / 2" class="card__media" />
+          <div class="card__body">
+            <p class="card__eyebrow">{d.status === 'current' ? ui.currentProjects : ui.previousProjects}</p>
+            <H class="card__title"><a href={localePath(lang, `/projects/${d.slug}/`)}><T value={d.title} compact /></a></H>
+            <p><T value={d.summary} /></p>
+          </div>
+        </li>
+      );
+    }
+    if (c.type === 'news') {
+      const d = c.entry.data;
+      return (
+        <li class="card">
+          <Img image={d.image} ratio="16 / 9" class="card__media" />
+          <div class="card__body">
+            <p class="card__eyebrow"><DateText value={d.date} /></p>
+            <H class="card__title"><a href={localePath(lang, `/news/${d.slug}/`)}><T value={d.title} compact /></a></H>
+            <p><T value={d.summary} /></p>
+          </div>
+        </li>
+      );
+    }
+    const d = c.entry.data;
+    return (
+      <li
+        class="card card--resource"
+        data-resource
+        data-category={c.categoryId}
+        data-search={filterable ? plainText(`${d.title} ${d.description} ${c.categoryName} ${d.format}`).toLowerCase() : undefined}
+      >
+        <div class="card__body">
+          <p class="card__eyebrow"><T value={c.categoryName} compact /></p>
+          <H class="card__title"><a href={localePath(lang, `/resources/${d.slug}/`)}><T value={d.title} compact /></a></H>
+          <p><T value={d.description} /></p>
+          <dl class="meta">
+            <div><dt>{ui.format}</dt><dd>{d.format}</dd></div>
+            <div><dt>{ui.fileSize}</dt><dd><T value={d.fileSize} compact /></dd></div>
+          </dl>
+          {d.isLarge && <p class="badge-pill">Large file</p>}
+        </div>
+      </li>
+    );
+  })}
+</ul>

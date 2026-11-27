@@ -1,0 +1,68 @@
+---
+import { getSettings, getUi, localePath, type Lang } from '../lib/site';
+import { asPlaceholder } from '../lib/todo.mjs';
+import T from './T.astro';
+import Img from './Img.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ui = await getUi(lang);
+const settings = await getSettings();
+const nav = [
+  { href: '/about/', label: ui.navAbout },
+  { href: '/projects/', label: ui.navProjects },
+  { href: '/resources/', label: ui.navResources },
+  { href: '/youth-programme/', label: ui.navYouth },
+  { href: '/news/', label: ui.navNews },
+  { href: '/contact/', label: ui.navContact },
+].map((i) => ({ ...i, href: localePath(lang, i.href) }));
+const path = Astro.url.pathname;
+const logoIsPlaceholder = !!asPlaceholder(settings.logo.src);
+const shortName = asPlaceholder(settings.shortName) ? settings.charityName : settings.shortName;
+---
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__brand" href={localePath(lang, '/')}>
+      {logoIsPlaceholder ? (
+        <span class="brand-text"><T value={shortName} compact /></span>
+      ) : (
+        <Img image={settings.logo} class="brand-logo" loading="eager" />
+      )}
+      <span class="visually-hidden"> {ui.navHome}</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      {ui.menu}
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        {nav.map((item) => {
+          const current = path.startsWith(item.href);
+          return (
+            <li>
+              <a href={item.href} aria-current={current ? 'page' : undefined}>{item.label}</a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  if (button && nav) {
+    const setOpen = (open: boolean) => {
+      button.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('is-open', open);
+    };
+    button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+        setOpen(false);
+        button.focus();
+      }
+    });
+  }
+</script>

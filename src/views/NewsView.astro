@@ -1,0 +1,30 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import T from '../components/T.astro';
+import Img from '../components/Img.astro';
+import DateText from '../components/DateText.astro';
+import { getUi, localePath, type Lang } from '../lib/site';
+
+interface Props { lang: Lang; entry: CollectionEntry<'news'> }
+const { lang, entry } = Astro.props;
+const ui = await getUi(lang);
+const d = entry.data;
+const { Content } = await render(entry);
+---
+<BaseLayout title={d.title} description={d.summary} lang={lang} ogImage={d.image}>
+  <article>
+    <header class="page-header">
+      <div class="container">
+        <p class="page-header__eyebrow"><a href={localePath(lang, '/news/')}>{ui.backToNews}</a></p>
+        <h1><T value={d.title} compact /></h1>
+        <p class="tag"><DateText value={d.date} />{d.youthProgramme && <> · {ui.navYouth}</>}</p>
+      </div>
+    </header>
+    <div class="container narrow section">
+      <Img image={d.image} ratio="16 / 9" class="wide-media" loading="eager" />
+      <p class="lead"><T value={d.summary} /></p>
+      <div class="prose"><Content /></div>
+    </div>
+  </article>
+</BaseLayout>

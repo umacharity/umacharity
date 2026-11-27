@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import T from '../components/T.astro';
+import Img from '../components/Img.astro';
+import BadgeGallery from '../components/BadgeGallery.astro';
+import Cards from '../components/Cards.astro';
+import LinkOrTodo from '../components/LinkOrTodo.astro';
+import { getPage, getUi, getLocalised, localePath, dateValue, type Lang } from '../lib/site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { data } = await getPage('youth', lang);
+const ui = await getUi(lang);
+const updates = (await getLocalised('news', lang))
+  .filter((n) => n.data.youthProgramme)
+  .sort((a, b) => dateValue(b.data.date) - dateValue(a.data.date))
+  .slice(0, 3);
+
+const toc = [
+  ['overview', ui.youthOverview],
+  ['who', ui.youthWho],
+  ['workshops', ui.youthWorkshops],
+  ['challenges', ui.youthChallenges],
+  ['skills', ui.youthSkills],
+  ['portfolio', ui.youthPortfolio],
+  ['parents', ui.youthParents],
+  ['register', ui.youthRegister],
+  ['safeguarding', ui.youthSafeguarding],
+];
+---
+<BaseLayout title={data.seo.title} description={data.seo.description} lang={lang} theme="youth" ogImage={data.seo.ogImage}>
+  <section class="youth-hero" aria-labelledby="youth-title">
+    <div class="container youth-hero__inner">
+      <div>
+        <p class="page-header__eyebrow">{ui.navYouth}</p>
+        <h1 id="youth-title">{data.title}</h1>
+        <p class="youth-hero__tagline"><T value={data.tagline} /></p>
+        <ul class="fact-chips" role="list">
+          {data.keyFacts.map((f) => <li><span class="fact-chips__label">{f.label}</span> {f.value}</li>)}
+        </ul>
+        <p class="button-row">
+          <a class="button" href="#register">{data.register.buttonLabel}</a>
+          <a class="button button--secondary" href={localePath(lang, '/youth-programme/portfolio/')}>{ui.portfolioAccess}</a>
+        </p>
+      </div>
+      <Img image={data.heroImage} ratio="4 / 3" class="youth-hero__media" loading="eager" />
+    </div>
+  </section>
+
+  <nav class="container on-this-page" aria-label={ui.onThisPage}>
+    <h2 class="visually-hidden">{ui.onThisPage}</h2>
+    <ul>{toc.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ul>
+  </nav>
+
+  <section id="overview" class="section" aria-labelledby="h-overview">
+    <div class="container narrow">
+      <h2 id="h-overview">{ui.youthOverview}</h2>
+      <T value={data.overview} paragraphs />
+      <h3>{ui.youthObjectives}</h3>
+      <ul class="tick-list">{data.objectives.map((o) => <li><T value={o} /></li>)}</ul>
+    </div>
+  </section>
+
+  <section id="who" class="section section--alt" aria-labelledby="h-who">
+    <div class="container narrow">
+      <h2 id="h-who">{ui.youthWho}</h2>
+      <T value={data.whoFor.text} paragraphs />
+      <T value={data.whoFor.eligibility} paragraphs />
+    </div>
+  </section>
+
+  <section id="workshops" class="section" aria-labelledby="h-workshops">
+    <div class="container">
+      <h2 id="h-workshops">{ui.youthWorkshops}</h2>
+      <ol class="step-cards" role="list">
+        {data.workshops.map((w, i) => (
+          <li class="step-card">
+            <span class="step-card__num" aria-hidden="true">{i + 1}</span>
+            <h3><span class="visually-hidden">Workshop {i + 1}: </span>{w.title}</h3>
+            <T value={w.summary} paragraphs />
+            <p class="step-card__evidence"><strong>{ui.youthEvidence}</strong> {w.evidenceExamples}</p>
+            <p class="step-card__when"><T value={w.when} compact /></p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section id="challenges" class="section section--alt" aria-labelledby="h-challenges">
+    <div class="container">
+      <h2 id="h-challenges">{ui.youthChallenges}</h2>
+      <ol class="step-cards step-cards--challenge" role="list">
+        {data.challenges.map((c, i) => (
+          <li class="step-card">
+            <span class="step-card__num" aria-hidden="true">{i + 1}</span>
+            <h3><span class="visually-hidden">Challenge {i + 1}: </span><T value={c.title} compact /></h3>
+            <T value={c.summary} paragraphs />
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills" class="section" aria-labelledby="h-skills">
+    <div class="container">
+      <h2 id="h-skills">{ui.youthSkills}</h2>
+      <T value={data.skillsIntro} paragraphs />
+      <BadgeGallery skills={data.skills} certificate={data.certificate} />
+    </div>
+  </section>
+
+  <section id="portfolio" class="section section--alt" aria-labelledby="h-portfolio">
+    <div class="container narrow">
+      <h2 id="h-portfolio">{ui.youthPortfolio}</h2>
+      <T value={data.portfolio.text} paragraphs />
+      <h3>{ui.youthBadges}</h3>
+      <T value={data.badges.text} paragraphs />
+      <T value={data.badges.howAwarded} paragraphs />
+      <p><a class="button" href={localePath(lang, '/youth-programme/portfolio/')}>{ui.portfolioAccess}</a></p>
+    </div>
+  </section>
+
+  <section id="parents" class="section" aria-labelledby="h-parents">
+    <div class="container narrow">
+      <h2 id="h-parents">{ui.youthParents}</h2>
+      <T value={data.parents.text} paragraphs />
+      <h3>{ui.youthConsent}</h3>
+      <T value={data.parents.consent} paragraphs />
+      <h3>{ui.youthQuestions}</h3>
+      <T value={data.parents.contact} paragraphs />
+    </div>
+  </section>
+
+  <section id="register" class="section register-panel" aria-labelledby="h-register">
+    <div class="container narrow">
+      <h2 id="h-register">{ui.youthRegister}</h2>
+      <T value={data.register.text} paragraphs />
+      <p><strong>{ui.youthDeadline}</strong> <T value={data.register.deadline} /></p>
+      <p><LinkOrTodo href={data.register.buttonUrl} class="button">{data.register.buttonLabel}</LinkOrTodo></p>
+    </div>
+  </section>
+
+  <section id="safeguarding" class="section section--alt" aria-labelledby="h-safeguarding">
+    <div class="container narrow">
+      <h2 id="h-safeguarding">{ui.youthSafeguarding}</h2>
+      <T value={data.safeguarding.text} paragraphs />
+      <h3>{ui.youthDsl}</h3>
+      <T value={data.safeguarding.dsl} paragraphs />
+      <h3>{ui.youthReport}</h3>
+      <T value={data.safeguarding.reportConcern} paragraphs />
+      <h3>{ui.youthPrivacy}</h3>
+      <T value={data.safeguarding.privacy} paragraphs />
+      <p><a href={localePath(lang, '/safeguarding/')}>{ui.safeguarding}</a> · <a href={localePath(lang, '/privacy/')}>{ui.privacy}</a></p>
+    </div>
+  </section>
+
+  {updates.length > 0 && (
+    <section class="section" aria-labelledby="h-updates">
+      <div class="container">
+        <h2 id="h-updates">{ui.youthUpdates}</h2>
+        <Cards lang={lang} items={updates.map((entry) => ({ type: 'news' as const, entry }))} />
+      </div>
+    </section>
+  )}
+</BaseLayout>

@@ -1,0 +1,38 @@
+seo:
+  title: "Home"
+  description: "{{TODO:home.seo.description | Search-result description of the charity | 140 to 160 characters | charity}}"
+hero:
+  headline: "{{TODO:home.hero.headline | Main homepage headline saying what the charity does | Up to 12 words | charity}}"
+  intro: "{{TODO:home.hero.intro | Short introduction to the charity: what it does and who for | 2 to 3 sentences, up to 60 words | charity}}"
+  image:
+    src: "{{IMG:home.hero.image | Main homepage photo showing the charity at work, with consent held for anyone pictured | 1600 × 900 px, landscape | charity}}"
+    alt: "{{TODO:home.hero.image.alt | Alt text describing the homepage photo | 1 sentence | charity}}"
+mission:
+  heading: "Our mission"
+  summary: "{{TODO:home.mission.summary | Summary of the charity mission and main activities | 50 to 80 words | charity}}"
+activities:
+  - title: "{{TODO:home.activity1.title | Name of the first main area of activity | Up to 6 words | charity}}"
+    description: "{{TODO:home.activity1.description | One-sentence description of that activity | Up to 30 words | charity}}"
+  - title: "{{TODO:home.activity2.title | Name of the second main area of activity | Up to 6 words | charity}}"
+    description: "{{TODO:home.activity2.description | One-sentence description of that activity | Up to 30 words | charity}}"
+  - title: "{{TODO:home.activity3.title | Name of the third main area of activity | Up to 6 words | charity}}"
+    description: "{{TODO:home.activity3.description | One-sentence description of that activity | Up to 30 words | charity}}"
+featuredProjects:
+  - project-one
+  - project-two
+featuredResources:
+  - resource-one
+  - resource-two
+  - resource-large-report
+resourcesCallout:
+  heading: "Resource library"
+  text: "{{TODO:home.resourcesCallout.text | Sentence inviting visitors to browse the charity publications and resources | Up to 35 words | charity}}"
+programmeCallout:
+  heading: "Youth Critical Thinking & Community Engagement Programme"
+  text: "{{TODO:home.programmeCallout.text | Short invitation to the youth programme for young people aged 14 to 16 in Wales | Up to 40 words | charity}}"
+  image:
+    src: "{{IMG:home.programmeCallout.image | Illustration or consented photo for the youth programme panel. No identifiable young people without consent | 1200 × 800 px | designer}}"
+    alt: "{{TODO:home.programmeCallout.image.alt | Alt text for the youth programme image | 1 sentence | designer}}"
+contactStrip:
+  heading: "Get in touch"
+  text: "{{TODO:home.contactStrip.text | One sentence inviting people to contact the charity, e.g. for partnerships or questions | Up to 25 words | charity}}"

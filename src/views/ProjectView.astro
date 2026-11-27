@@ -1,0 +1,37 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import T from '../components/T.astro';
+import Img from '../components/Img.astro';
+import { getUi, localePath, type Lang } from '../lib/site';
+
+interface Props { lang: Lang; entry: CollectionEntry<'projects'> }
+const { lang, entry } = Astro.props;
+const ui = await getUi(lang);
+const d = entry.data;
+const { Content } = await render(entry);
+---
+<BaseLayout title={d.title} description={d.summary} lang={lang} ogImage={d.image}>
+  <article>
+    <header class="page-header">
+      <div class="container">
+        <p class="page-header__eyebrow"><a href={localePath(lang, '/projects/')}>{ui.backToProjects}</a></p>
+        <h1><T value={d.title} compact /></h1>
+        <p class="page-header__intro"><T value={d.summary} /></p>
+        <p class="tag">{d.status === 'current' ? ui.currentProjects : ui.previousProjects} · <T value={d.dates} compact /></p>
+      </div>
+    </header>
+    <div class="container prose-layout">
+      <Img image={d.image} ratio="3 / 2" class="wide-media" loading="eager" />
+      <div class="prose"><Content /></div>
+      <aside class="info-panel" aria-label="Project details">
+        <h2>{ui.participation}</h2>
+        <T value={d.participation} paragraphs />
+        <h2>{ui.partners}</h2>
+        <ul>{d.partners.map((p) => <li><T value={p} /></li>)}</ul>
+        <h2>{ui.outcomes}</h2>
+        <T value={d.outcomes} paragraphs />
+      </aside>
+    </div>
+  </article>
+</BaseLayout>

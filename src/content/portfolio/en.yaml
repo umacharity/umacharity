@@ -1,0 +1,50 @@
+# Participants reach their own portfolio through a secure link to a RESTRICTED Padlet,
+# sent by staff. Private Padlets are never embedded on this site: Padlet's standard
+# embedding needs login restrictions switched off. Only an anonymised example may be embedded.
+seo:
+  title: "Your digital portfolio"
+  description: "How participants in the youth programme reach their private digital portfolio."
+intro: "{{TODO:portfolio.intro | Friendly intro for participants explaining what their portfolio is for | 2 to 3 sentences | charity}}"
+steps:
+  - title: "You get a private link"
+    description: "Programme staff send you a secure link to your own portfolio. Only you and the programme staff can see it."
+  - title: "Sign in when asked"
+    description: "{{TODO:portfolio.steps.signIn | How participants sign in to Padlet, depending on the access setup chosen | 1 to 2 sentences | designer}}"
+  - title: "Add your evidence"
+    description: "Add writing, photos, audio or video to the section for each workshop and challenge. Staff review it and record the skills you show."
+  - title: "Keep your link private"
+    description: "Don't share your link or post it online. If you think someone else has it, tell programme staff."
+distribution: "{{TODO:portfolio.distribution | How and when staff give participants their link, e.g. at the first workshop or by email to a parent or carer | 1 to 2 sentences | safeguarding}}"
+lostLink: "{{TODO:portfolio.lostLink | What a participant should do if they lose their link or cannot get in | 1 to 2 sentences, with a contact | charity}}"
+sections:
+  - title: "Portfolio home"
+    description: "Your approved display name, an introduction to the programme, how to upload evidence and your progress so far."
+  - title: "Workshop 1: Media Literacy and Critical Thinking"
+    description: "Evidence of analysing misinformation, comparing sources and explaining how you evaluate information."
+  - title: "Workshop 2: Community Stories and Communication"
+    description: "Interview plans, approved storytelling activities, reflections and communication exercises."
+  - title: "Workshop 3: Community Investigation and Research"
+    description: "Research questions, information you gathered, your findings and proposed solutions to local issues."
+  - title: "Workshop 4: Civic Action and Community Engagement"
+    description: "Planning activities, teamwork, engagement with decision-makers and reflections on community action."
+  - title: "Final reflection and skills evidence"
+    description: "What you learned, the skills you developed and the examples that best show your progress."
+example:
+  heading: "See an example portfolio"
+  text: "This example uses made-up content to show how a portfolio is laid out. It does not belong to a real participant."
+  embedUrl: "{{TODO:portfolio.example.embedUrl | Embed link for the anonymised example Padlet, which must contain only fictional content | URL | designer}}"
+  embedTitle: "Example portfolio with fictional content"
+exampleEvidence:
+  - section: "Workshop 1"
+    title: "Example: Comparing two headlines"
+    text: "Example participant 'Alex' (fictional) compares two made-up headlines about the same event and explains which source is more reliable and why."
+    skills: ["Critical thinking", "Digital literacy"]
+  - section: "Workshop 3"
+    title: "Example: Our research question"
+    text: "A fictional group writes a research question about a made-up local issue, lists where they will look for information and shares one finding."
+    skills: ["Research", "Teamwork"]
+  - section: "Final reflection"
+    title: "Example: What I learned"
+    text: "A short fictional reflection describing one skill that improved during the programme, with a link to the evidence that shows it."
+    skills: ["Communication"]
+privacy: "{{TODO:portfolio.privacy | Short privacy note for participants: who can see their portfolio, what happens to it at the end of the programme, and when it is deleted | 2 to 4 sentences | safeguarding}}"

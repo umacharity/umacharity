@@ -1,0 +1,84 @@
+---
+// Portfolio access. Participants get secure links to RESTRICTED Padlets from staff.
+// Never embed a private Padlet here: Padlet's standard embed needs login restrictions off.
+// Only the anonymised example (fictional content) may be embedded.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import T from '../components/T.astro';
+import Placeholder from '../components/Placeholder.astro';
+import { getPage, getUi, localePath, isReal, type Lang } from '../lib/site';
+import { asPlaceholder } from '../lib/todo.mjs';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { data } = await getPage('portfolio', lang);
+const ui = await getUi(lang);
+const embedTodo = asPlaceholder(data.example.embedUrl);
+---
+<BaseLayout title={data.seo.title} description={data.seo.description} lang={lang} theme="youth">
+  <PageHeader title={data.seo.title} intro={data.intro} eyebrow={ui.navYouth} />
+
+  <section class="section" aria-labelledby="h-steps">
+    <div class="container">
+      <h2 id="h-steps">{ui.portfolioHow}</h2>
+      <ol class="step-cards" role="list">
+        {data.steps.map((s, i) => (
+          <li class="step-card">
+            <span class="step-card__num" aria-hidden="true">{i + 1}</span>
+            <h3>{s.title}</h3>
+            <p><T value={s.description} /></p>
+          </li>
+        ))}
+      </ol>
+      <div class="narrow">
+        <h3>{ui.portfolioWhenLink}</h3>
+        <T value={data.distribution} paragraphs />
+        <h3>{ui.portfolioLost}</h3>
+        <T value={data.lostLink} paragraphs />
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="h-sections">
+    <div class="container narrow">
+      <h2 id="h-sections">{ui.portfolioSections}</h2>
+      <ol class="numbered">
+        {data.sections.map((s) => <li><strong>{s.title}.</strong> {s.description}</li>)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-example">
+    <div class="container">
+      <h2 id="h-example">{data.example.heading} <span class="example-label">{ui.example}</span></h2>
+      <p>{data.example.text}</p>
+      <ul class="card-grid" role="list">
+        {data.exampleEvidence.map((e) => (
+          <li class="card card--example">
+            <div class="card__body">
+              <p class="example-label">{ui.example}</p>
+              <p class="card__eyebrow">{e.section}</p>
+              <h3 class="card__title">{e.title}</h3>
+              <p>{e.text}</p>
+              <ul class="skill-tags" aria-label="Skills shown">{e.skills.map((s) => <li>{s}</li>)}</ul>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <div class="example-embed">
+        <p class="example-label">{ui.example}: fictional content only</p>
+        {isReal(data.example.embedUrl) ? (
+          <iframe src={data.example.embedUrl} title={data.example.embedTitle} loading="lazy" allow="clipboard-write"></iframe>
+        ) : embedTodo && <Placeholder p={embedTodo} block />}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="h-privacy">
+    <div class="container narrow">
+      <h2 id="h-privacy">{ui.portfolioPrivacy}</h2>
+      <T value={data.privacy} paragraphs />
+      <p><a href={localePath(lang, '/privacy/')}>{ui.privacy}</a> · <a href={localePath(lang, '/youth-programme/')}>{ui.navYouth}</a></p>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,11 @@
+---
+import { asPlaceholder } from '../lib/todo.mjs';
+import Placeholder from './Placeholder.astro';
+interface Props { value: Date | string; compact?: boolean }
+const { value, compact = true } = Astro.props;
+const p = typeof value === 'string' ? asPlaceholder(value) : null;
+const d = value instanceof Date ? value : null;
+---
+{p ? <Placeholder p={p} compact={compact} /> : d ? (
+  <time datetime={d.toISOString().slice(0, 10)}>{d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</time>
+) : <span>{String(value)}</span>}

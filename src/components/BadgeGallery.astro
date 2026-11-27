@@ -1,0 +1,28 @@
+---
+// Eight skills badges plus a certificate preview. Badge artwork stays a placeholder until designed.
+import T from './T.astro';
+import Img from './Img.astro';
+
+interface Props {
+  skills: { name: string; description: string; badge: { src: string; alt: string } }[];
+  certificate: { text: string; image: { src: string; alt: string } };
+  headingLevel?: 3 | 4;
+}
+const { skills, certificate, headingLevel = 3 } = Astro.props;
+const H = `h${headingLevel}` as 'h3' | 'h4';
+---
+<div class="badge-gallery">
+  <ul class="badge-grid" role="list">
+    {skills.map((s, i) => (
+      <li class="badge-slot">
+        <Img image={s.badge} ratio="1 / 1" class="badge-slot__art" />
+        <H class="badge-slot__name"><span class="badge-slot__num" aria-hidden="true">{i + 1}</span> {s.name}</H>
+        <p><T value={s.description} /></p>
+      </li>
+    ))}
+  </ul>
+  <figure class="certificate-slot">
+    <Img image={certificate.image} ratio="1.414 / 1" />
+    <figcaption><T value={certificate.text} /></figcaption>
+  </figure>
+</div>

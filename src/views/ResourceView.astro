@@ -1,0 +1,88 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import T from '../components/T.astro';
+import Img from '../components/Img.astro';
+import DateText from '../components/DateText.astro';
+import Placeholder from '../components/Placeholder.astro';
+import { getUi, localePath, isReal, getCategory, type Lang } from '../lib/site';
+import { asPlaceholder, plainText } from '../lib/todo.mjs';
+
+interface Props { lang: Lang; entry: CollectionEntry<'resources'> }
+const { lang, entry } = Astro.props;
+const ui = await getUi(lang);
+const d = entry.data;
+const category = await getCategory(d.category, lang);
+const { Content } = await render(entry);
+const fileReady = isReal(d.fileUrl);
+const urlTodo = asPlaceholder(d.fileUrl);
+const isPdf = d.format === 'PDF';
+---
+<BaseLayout title={d.title} description={d.description} lang={lang} ogImage={d.cover}>
+  <article>
+    <header class="page-header">
+      <div class="container">
+        <p class="page-header__eyebrow"><a href={localePath(lang, '/resources/')}>{ui.backToResources}</a></p>
+        <h1><T value={d.title} compact /></h1>
+      </div>
+    </header>
+    <div class="container resource-layout section">
+      <div>
+        <div class="lead"><T value={d.description} paragraphs /></div>
+        <dl class="meta meta--large">
+          <div><dt>{ui.category}</dt><dd><T value={category?.data.name ?? ''} compact /></dd></div>
+          <div><dt>{ui.format}</dt><dd>{d.format}</dd></div>
+          <div><dt>{ui.fileSize}</dt><dd><T value={d.fileSize} compact /></dd></div>
+          <div><dt>{ui.published}</dt><dd><DateText value={d.published} /></dd></div>
+        </dl>
+        {d.isLarge && <p class="notice">{ui.largeFileWarning}</p>}
+        <p>
+          {fileReady ? (
+            <a class="button button--download" href={d.fileUrl} download>
+              {ui.download} <span class="visually-hidden">{plainText(d.title)}</span> ({d.format}, {plainText(d.fileSize)})
+            </a>
+          ) : urlTodo && <Placeholder p={urlTodo} />}
+        </p>
+        <div class="prose"><Content /></div>
+      </div>
+      {d.cover && <Img image={d.cover} ratio="1 / 1.414" class="resource-cover" />}
+    </div>
+
+    {isPdf && (
+      <div class="container section">
+        {fileReady ? (
+          <details class="pdf-preview" data-pdf={d.fileUrl}>
+            <summary>{ui.previewPdf}</summary>
+            <div class="pdf-preview__frame" data-frame></div>
+            <p class="pdf-preview__fallback" data-unsupported hidden>{ui.previewUnsupported}</p>
+          </details>
+        ) : (
+          <div class="ph ph--text ph--block" data-placeholder={`${urlTodo?.id ?? 'resource'}.preview`}>
+            <span class="ph__label">PDF preview</span>
+            <span class="ph__need">An inline preview appears here once the file URL is set. It loads only when the visitor asks for it, so large PDFs don't slow the page.</span>
+          </div>
+        )}
+      </div>
+    )}
+  </article>
+</BaseLayout>
+
+<script>
+  // Load the PDF only when the visitor opens the preview, so big files don't download automatically.
+  for (const details of document.querySelectorAll<HTMLDetailsElement>('details[data-pdf]')) {
+    details.addEventListener('toggle', () => {
+      if (!details.open) return;
+      const frame = details.querySelector<HTMLElement>('[data-frame]')!;
+      if (frame.childElementCount) return;
+      if ('pdfViewerEnabled' in navigator && !navigator.pdfViewerEnabled) {
+        details.querySelector<HTMLElement>('[data-unsupported]')!.hidden = false;
+        return;
+      }
+      const iframe = document.createElement('iframe');
+      iframe.src = details.dataset.pdf!;
+      iframe.title = 'PDF preview';
+      iframe.loading = 'lazy';
+      frame.append(iframe);
+    });
+  }
+</script>

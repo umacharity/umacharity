@@ -1,0 +1,28 @@
+# Site-wide details shown in the header, footer and contact page.
+# Edit in the CMS under "Site settings".
+charityName: "{{TODO:site.charityName | Charity name exactly as it should appear on the website | Up to 80 characters | trustees}}"
+shortName: "{{TODO:site.shortName | Short name or abbreviation used in the header, if any | Up to 25 characters | charity}}"
+tagline: "{{TODO:site.tagline | One-line description of the charity for the footer and search results | Up to 120 characters | charity}}"
+charityNumber: "{{TODO:site.charityNumber | Registered charity number (Charity Commission for England and Wales) | Number | trustees}}"
+companyNumber: "{{TODO:site.companyNumber | Company number if the charity is also a company or CIO, or write none | Number or none | trustees}}"
+registeredAddress: "{{TODO:site.registeredAddress | Registered address as it appears on the charity register | Postal address | trustees}}"
+emails:
+  - label: "General enquiries"
+    address: "{{TODO:site.email.info | General enquiries email address, e.g. info@ your domain | Email address | charity}}"
+  - label: "Projects"
+    address: "{{TODO:site.email.projects | Projects email address, or write none if not wanted | Email address | charity}}"
+  - label: "Resources"
+    address: "{{TODO:site.email.resources | Resources email address, or write none if not wanted | Email address | charity}}"
+phone: "{{TODO:site.phone | Public phone number, or write none to leave it off the site | Phone number or none | charity}}"
+social:
+  - platform: "{{TODO:site.social.1.platform | Name of the first social media platform the charity uses | Platform name | charity}}"
+    url: "{{TODO:site.social.1.url | Full link to that social media profile | URL | charity}}"
+contactForm:
+  endpoint: "{{TODO:site.contactForm.endpoint | Form service endpoint URL, set up in an account the charity owns | URL | designer}}"
+safeguardingPolicyUrl: "{{TODO:site.safeguardingPolicyUrl | Link to the full safeguarding policy document, once uploaded | URL | safeguarding}}"
+logo:
+  src: "{{IMG:site.logo | Charity logo, horizontal version for the header | SVG preferred, or PNG at least 600 px wide | designer}}"
+  alt: "{{TODO:site.logo.alt | Alt text for the logo, usually the charity name | Up to 80 characters | designer}}"
+defaultOgImage:
+  src: "{{IMG:site.ogImage | Default sharing image shown when a page is shared on social media | 1200 × 630 px | designer}}"
+  alt: "{{TODO:site.ogImage.alt | Alt text describing the default sharing image | 1 sentence | designer}}"

@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Cards from '../components/Cards.astro';
+import { getUi, getLocalised, dateValue, type Lang } from '../lib/site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ui = await getUi(lang);
+const posts = (await getLocalised('news', lang)).sort((a, b) => dateValue(b.data.date) - dateValue(a.data.date));
+---
+<BaseLayout title={ui.navNews} description={ui.newsDescription} lang={lang}>
+  <PageHeader title={ui.navNews} intro={ui.newsIntro} />
+  <div class="container section">
+    <Cards lang={lang} headingLevel={2} items={posts.map((entry) => ({ type: 'news' as const, entry }))} />
+  </div>
+</BaseLayout>

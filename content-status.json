@@ -1,0 +1,2190 @@
+{
+  "generated": "2026-11-27T17:24:38.324Z",
+  "total": 216,
+  "images": 23,
+  "byOwner": {
+    "charity": 151,
+    "safeguarding": 12,
+    "designer": 32,
+    "trustees": 21
+  },
+  "byPage": {
+    "Decisions": 7,
+    "Site-wide (header, footer, contact details)": 18,
+    "Home": 17,
+    "About us": 23,
+    "About us: team and trustees": 8,
+    "Projects and programmes": 20,
+    "Resource library": 28,
+    "Youth Skills Programme": 58,
+    "Portfolio access": 6,
+    "News": 14,
+    "Contact": 4,
+    "Privacy notice": 3,
+    "Cookie notice": 3,
+    "Accessibility statement": 3,
+    "Safeguarding": 4
+  },
+  "items": [
+    {
+      "id": "decisions.domain",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Preferred domain names for the website, in order of preference, e.g. a .org.uk and a .cymru option",
+      "format": "Up to 3 options",
+      "owner": "trustees",
+      "file": "decisions.yaml",
+      "line": 10
+    },
+    {
+      "id": "decisions.emailAddresses",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Which email addresses are wanted (e.g. info, projects, resources) and whether each needs a full mailbox that can send, or just forwarding to an existing inbox",
+      "format": "List of addresses with mailbox or forwarding",
+      "owner": "charity",
+      "file": "decisions.yaml",
+      "line": 11
+    },
+    {
+      "id": "decisions.branding",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Do brand colours, a logo or fonts already exist? If yes, send the files or colour codes. If not, confirm the designer should propose some",
+      "format": "Yes with files, or no",
+      "owner": "charity",
+      "file": "decisions.yaml",
+      "line": 12
+    },
+    {
+      "id": "decisions.socialAccounts",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Which social media accounts the charity has and wants linked from the website",
+      "format": "List of platforms and links",
+      "owner": "charity",
+      "file": "decisions.yaml",
+      "line": 13
+    },
+    {
+      "id": "decisions.participantCount",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Expected number of young people in the pilot, and number of facilitators. This decides which Padlet plan is needed, because the free plan allows only 3 Padlets",
+      "format": "Numbers",
+      "owner": "charity",
+      "file": "decisions.yaml",
+      "line": 14
+    },
+    {
+      "id": "decisions.accountOwner",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Who at the charity will own the accounts (domain, GitHub, Cloudflare, Padlet, form service). Use a shared charity email address, not a personal one",
+      "format": "Name, role and shared email",
+      "owner": "trustees",
+      "file": "decisions.yaml",
+      "line": 15
+    },
+    {
+      "id": "language.choice",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Is a Welsh-language version of the website needed, now or later? If yes, who will provide the translations?",
+      "format": "Yes now, yes later, or no, plus who translates",
+      "owner": "trustees",
+      "file": "decisions.yaml",
+      "line": 7
+    },
+    {
+      "id": "site.charityName",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Charity name exactly as it should appear on the website",
+      "format": "Up to 80 characters",
+      "owner": "trustees",
+      "file": "src/content/settings/site.yaml",
+      "line": 3
+    },
+    {
+      "id": "site.shortName",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Short name or abbreviation used in the header, if any",
+      "format": "Up to 25 characters",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 4
+    },
+    {
+      "id": "site.tagline",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "One-line description of the charity for the footer and search results",
+      "format": "Up to 120 characters",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 5
+    },
+    {
+      "id": "site.charityNumber",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Registered charity number (Charity Commission for England and Wales)",
+      "format": "Number",
+      "owner": "trustees",
+      "file": "src/content/settings/site.yaml",
+      "line": 6
+    },
+    {
+      "id": "site.companyNumber",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Company number if the charity is also a company or CIO, or write none",
+      "format": "Number or none",
+      "owner": "trustees",
+      "file": "src/content/settings/site.yaml",
+      "line": 7
+    },
+    {
+      "id": "site.registeredAddress",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Registered address as it appears on the charity register",
+      "format": "Postal address",
+      "owner": "trustees",
+      "file": "src/content/settings/site.yaml",
+      "line": 8
+    },
+    {
+      "id": "site.email.info",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "General enquiries email address, e.g. info@ your domain",
+      "format": "Email address",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 11
+    },
+    {
+      "id": "site.email.projects",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Projects email address, or write none if not wanted",
+      "format": "Email address",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 13
+    },
+    {
+      "id": "site.email.resources",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Resources email address, or write none if not wanted",
+      "format": "Email address",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 15
+    },
+    {
+      "id": "site.phone",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Public phone number, or write none to leave it off the site",
+      "format": "Phone number or none",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 16
+    },
+    {
+      "id": "site.social.1.platform",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Name of the first social media platform the charity uses",
+      "format": "Platform name",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 18
+    },
+    {
+      "id": "site.social.1.url",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Full link to that social media profile",
+      "format": "URL",
+      "owner": "charity",
+      "file": "src/content/settings/site.yaml",
+      "line": 19
+    },
+    {
+      "id": "site.contactForm.endpoint",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Form service endpoint URL, set up in an account the charity owns",
+      "format": "URL",
+      "owner": "designer",
+      "file": "src/content/settings/site.yaml",
+      "line": 21
+    },
+    {
+      "id": "site.safeguardingPolicyUrl",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Link to the full safeguarding policy document, once uploaded",
+      "format": "URL",
+      "owner": "safeguarding",
+      "file": "src/content/settings/site.yaml",
+      "line": 22
+    },
+    {
+      "id": "site.logo",
+      "type": "image",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Charity logo, horizontal version for the header",
+      "format": "SVG preferred, or PNG at least 600 px wide",
+      "owner": "designer",
+      "file": "src/content/settings/site.yaml",
+      "line": 24
+    },
+    {
+      "id": "site.logo.alt",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Alt text for the logo, usually the charity name",
+      "format": "Up to 80 characters",
+      "owner": "designer",
+      "file": "src/content/settings/site.yaml",
+      "line": 25
+    },
+    {
+      "id": "site.ogImage",
+      "type": "image",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Default sharing image shown when a page is shared on social media",
+      "format": "1200 × 630 px",
+      "owner": "designer",
+      "file": "src/content/settings/site.yaml",
+      "line": 27
+    },
+    {
+      "id": "site.ogImage.alt",
+      "type": "text",
+      "page": "Site-wide (header, footer, contact details)",
+      "need": "Alt text describing the default sharing image",
+      "format": "1 sentence",
+      "owner": "designer",
+      "file": "src/content/settings/site.yaml",
+      "line": 28
+    },
+    {
+      "id": "home.seo.description",
+      "type": "text",
+      "page": "Home",
+      "need": "Search-result description of the charity",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 3
+    },
+    {
+      "id": "home.hero.headline",
+      "type": "text",
+      "page": "Home",
+      "need": "Main homepage headline saying what the charity does",
+      "format": "Up to 12 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 5
+    },
+    {
+      "id": "home.hero.intro",
+      "type": "text",
+      "page": "Home",
+      "need": "Short introduction to the charity: what it does and who for",
+      "format": "2 to 3 sentences, up to 60 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 6
+    },
+    {
+      "id": "home.hero.image",
+      "type": "image",
+      "page": "Home",
+      "need": "Main homepage photo showing the charity at work, with consent held for anyone pictured",
+      "format": "1600 × 900 px, landscape",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 8
+    },
+    {
+      "id": "home.hero.image.alt",
+      "type": "text",
+      "page": "Home",
+      "need": "Alt text describing the homepage photo",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 9
+    },
+    {
+      "id": "home.mission.summary",
+      "type": "text",
+      "page": "Home",
+      "need": "Summary of the charity mission and main activities",
+      "format": "50 to 80 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 12
+    },
+    {
+      "id": "home.activity1.title",
+      "type": "text",
+      "page": "Home",
+      "need": "Name of the first main area of activity",
+      "format": "Up to 6 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 14
+    },
+    {
+      "id": "home.activity1.description",
+      "type": "text",
+      "page": "Home",
+      "need": "One-sentence description of that activity",
+      "format": "Up to 30 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 15
+    },
+    {
+      "id": "home.activity2.title",
+      "type": "text",
+      "page": "Home",
+      "need": "Name of the second main area of activity",
+      "format": "Up to 6 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 16
+    },
+    {
+      "id": "home.activity2.description",
+      "type": "text",
+      "page": "Home",
+      "need": "One-sentence description of that activity",
+      "format": "Up to 30 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 17
+    },
+    {
+      "id": "home.activity3.title",
+      "type": "text",
+      "page": "Home",
+      "need": "Name of the third main area of activity",
+      "format": "Up to 6 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 18
+    },
+    {
+      "id": "home.activity3.description",
+      "type": "text",
+      "page": "Home",
+      "need": "One-sentence description of that activity",
+      "format": "Up to 30 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 19
+    },
+    {
+      "id": "home.resourcesCallout.text",
+      "type": "text",
+      "page": "Home",
+      "need": "Sentence inviting visitors to browse the charity publications and resources",
+      "format": "Up to 35 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 29
+    },
+    {
+      "id": "home.programmeCallout.text",
+      "type": "text",
+      "page": "Home",
+      "need": "Short invitation to the youth programme for young people aged 14 to 16 in Wales",
+      "format": "Up to 40 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 32
+    },
+    {
+      "id": "home.programmeCallout.image",
+      "type": "image",
+      "page": "Home",
+      "need": "Illustration or consented photo for the youth programme panel. No identifiable young people without consent",
+      "format": "1200 × 800 px",
+      "owner": "designer",
+      "file": "src/content/home/en.yaml",
+      "line": 34
+    },
+    {
+      "id": "home.programmeCallout.image.alt",
+      "type": "text",
+      "page": "Home",
+      "need": "Alt text for the youth programme image",
+      "format": "1 sentence",
+      "owner": "designer",
+      "file": "src/content/home/en.yaml",
+      "line": 35
+    },
+    {
+      "id": "home.contactStrip.text",
+      "type": "text",
+      "page": "Home",
+      "need": "One sentence inviting people to contact the charity, e.g. for partnerships or questions",
+      "format": "Up to 25 words",
+      "owner": "charity",
+      "file": "src/content/home/en.yaml",
+      "line": 38
+    },
+    {
+      "id": "about.seo.description",
+      "type": "text",
+      "page": "About us",
+      "need": "Search-result description of the About page",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 3
+    },
+    {
+      "id": "about.intro",
+      "type": "text",
+      "page": "About us",
+      "need": "Opening paragraph introducing the charity",
+      "format": "40 to 70 words",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 4
+    },
+    {
+      "id": "about.image",
+      "type": "image",
+      "page": "About us",
+      "need": "Photo representing the charity, its people or its community. Consent held for anyone pictured",
+      "format": "1600 × 900 px",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 6
+    },
+    {
+      "id": "about.image.alt",
+      "type": "text",
+      "page": "About us",
+      "need": "Alt text for the About page photo",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 7
+    },
+    {
+      "id": "about.background",
+      "type": "text",
+      "page": "About us",
+      "need": "Short history of the charity: when and why it was founded, and how it has developed",
+      "format": "120 to 200 words",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 8
+    },
+    {
+      "id": "about.mission",
+      "type": "text",
+      "page": "About us",
+      "need": "The charity mission statement",
+      "format": "1 to 3 sentences",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 9
+    },
+    {
+      "id": "about.value1.title",
+      "type": "text",
+      "page": "About us",
+      "need": "First charity value",
+      "format": "1 to 3 words",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 11
+    },
+    {
+      "id": "about.value1.description",
+      "type": "text",
+      "page": "About us",
+      "need": "What this value means in practice",
+      "format": "1 to 2 sentences",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 12
+    },
+    {
+      "id": "about.value2.title",
+      "type": "text",
+      "page": "About us",
+      "need": "Second charity value",
+      "format": "1 to 3 words",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 13
+    },
+    {
+      "id": "about.value2.description",
+      "type": "text",
+      "page": "About us",
+      "need": "What this value means in practice",
+      "format": "1 to 2 sentences",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 14
+    },
+    {
+      "id": "about.value3.title",
+      "type": "text",
+      "page": "About us",
+      "need": "Third charity value",
+      "format": "1 to 3 words",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 15
+    },
+    {
+      "id": "about.value3.description",
+      "type": "text",
+      "page": "About us",
+      "need": "What this value means in practice",
+      "format": "1 to 2 sentences",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 16
+    },
+    {
+      "id": "about.objective1",
+      "type": "text",
+      "page": "About us",
+      "need": "First charitable objective, as in the governing document or in plain English",
+      "format": "1 sentence",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 18
+    },
+    {
+      "id": "about.objective2",
+      "type": "text",
+      "page": "About us",
+      "need": "Second charitable objective",
+      "format": "1 sentence",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 19
+    },
+    {
+      "id": "about.objective3",
+      "type": "text",
+      "page": "About us",
+      "need": "Third charitable objective, or remove if there are only two",
+      "format": "1 sentence",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 20
+    },
+    {
+      "id": "about.expertise1.title",
+      "type": "text",
+      "page": "About us",
+      "need": "First area of work or expertise",
+      "format": "Up to 6 words",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 22
+    },
+    {
+      "id": "about.expertise1.description",
+      "type": "text",
+      "page": "About us",
+      "need": "What the charity does in this area",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 23
+    },
+    {
+      "id": "about.expertise2.title",
+      "type": "text",
+      "page": "About us",
+      "need": "Second area of work or expertise",
+      "format": "Up to 6 words",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 24
+    },
+    {
+      "id": "about.expertise2.description",
+      "type": "text",
+      "page": "About us",
+      "need": "What the charity does in this area",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 25
+    },
+    {
+      "id": "about.expertise3.title",
+      "type": "text",
+      "page": "About us",
+      "need": "Third area of work or expertise",
+      "format": "Up to 6 words",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 26
+    },
+    {
+      "id": "about.expertise3.description",
+      "type": "text",
+      "page": "About us",
+      "need": "What the charity does in this area",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 27
+    },
+    {
+      "id": "about.teamIntro",
+      "type": "text",
+      "page": "About us",
+      "need": "Short introduction to the staff team, or say if the charity is volunteer-run",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/about/en.yaml",
+      "line": 28
+    },
+    {
+      "id": "about.trusteesIntro",
+      "type": "text",
+      "page": "About us",
+      "need": "Short introduction to the board of trustees and how the charity is governed",
+      "format": "1 to 2 sentences",
+      "owner": "trustees",
+      "file": "src/content/about/en.yaml",
+      "line": 29
+    },
+    {
+      "id": "team.staff1.name",
+      "type": "text",
+      "page": "About us: team and trustees",
+      "need": "Name of a staff member, with their permission to appear",
+      "format": "Full name",
+      "owner": "charity",
+      "file": "src/content/team/en/staff-1.yaml",
+      "line": 1
+    },
+    {
+      "id": "team.staff1.role",
+      "type": "text",
+      "page": "About us: team and trustees",
+      "need": "Job title",
+      "format": "Up to 6 words",
+      "owner": "charity",
+      "file": "src/content/team/en/staff-1.yaml",
+      "line": 2
+    },
+    {
+      "id": "team.staff1.bio",
+      "type": "text",
+      "page": "About us: team and trustees",
+      "need": "Short biography",
+      "format": "40 to 60 words",
+      "owner": "charity",
+      "file": "src/content/team/en/staff-1.yaml",
+      "line": 4
+    },
+    {
+      "id": "team.staff1.photo",
+      "type": "image",
+      "page": "About us: team and trustees",
+      "need": "Head-and-shoulders photo, with consent",
+      "format": "600 × 600 px, square",
+      "owner": "charity",
+      "file": "src/content/team/en/staff-1.yaml",
+      "line": 6
+    },
+    {
+      "id": "team.staff1.photo.alt",
+      "type": "text",
+      "page": "About us: team and trustees",
+      "need": "Alt text for the photo, e.g. the person name",
+      "format": "Up to 10 words",
+      "owner": "charity",
+      "file": "src/content/team/en/staff-1.yaml",
+      "line": 7
+    },
+    {
+      "id": "team.trustee1.name",
+      "type": "text",
+      "page": "About us: team and trustees",
+      "need": "Name of a trustee, with their permission to appear",
+      "format": "Full name",
+      "owner": "trustees",
+      "file": "src/content/team/en/trustee-1.yaml",
+      "line": 1
+    },
+    {
+      "id": "team.trustee1.role",
+      "type": "text",
+      "page": "About us: team and trustees",
+      "need": "Role on the board, e.g. Chair, Treasurer or Trustee",
+      "format": "Up to 4 words",
+      "owner": "trustees",
+      "file": "src/content/team/en/trustee-1.yaml",
+      "line": 2
+    },
+    {
+      "id": "team.trustee1.bio",
+      "type": "text",
+      "page": "About us: team and trustees",
+      "need": "Short biography",
+      "format": "40 to 60 words",
+      "owner": "trustees",
+      "file": "src/content/team/en/trustee-1.yaml",
+      "line": 4
+    },
+    {
+      "id": "projects.project1.title",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Name of project 1",
+      "format": "Up to 10 words",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 2
+    },
+    {
+      "id": "projects.project1.summary",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "One- or two-sentence summary of project 1 for cards and search results",
+      "format": "Up to 40 words",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 5
+    },
+    {
+      "id": "projects.project1.image",
+      "type": "image",
+      "page": "Projects and programmes",
+      "need": "Photo or graphic for project 1, with consent held for anyone pictured",
+      "format": "1200 × 800 px",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 7
+    },
+    {
+      "id": "projects.project1.image.alt",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Alt text for the project 1 image",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 8
+    },
+    {
+      "id": "projects.project1.dates",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "When project 1 ran or runs, e.g. 2024 to 2025, or ongoing",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 9
+    },
+    {
+      "id": "projects.project1.participation",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Who can take part in project 1 and how, or who took part",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 10
+    },
+    {
+      "id": "projects.project1.partners",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Partner organisations and funders for project 1, with permission to name them, or write none",
+      "format": "List of names",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 12
+    },
+    {
+      "id": "projects.project1.outcomes",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "What project 1 achieved or aims to achieve. Only verified figures",
+      "format": "2 to 4 sentences",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 13
+    },
+    {
+      "id": "projects.project1.body",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Full description of project 1: the need it responds to, what happens and who benefits",
+      "format": "200 to 400 words",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-one.md",
+      "line": 17
+    },
+    {
+      "id": "projects.project2.title",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Name of project 2",
+      "format": "Up to 10 words",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 2
+    },
+    {
+      "id": "projects.project2.summary",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "One- or two-sentence summary of project 2 for cards and search results",
+      "format": "Up to 40 words",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 5
+    },
+    {
+      "id": "projects.project2.image",
+      "type": "image",
+      "page": "Projects and programmes",
+      "need": "Photo or graphic for project 2, with consent held for anyone pictured",
+      "format": "1200 × 800 px",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 7
+    },
+    {
+      "id": "projects.project2.image.alt",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Alt text for the project 2 image",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 8
+    },
+    {
+      "id": "projects.project2.dates",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "When project 2 ran or runs, e.g. 2024 to 2025, or ongoing",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 9
+    },
+    {
+      "id": "projects.project2.participation",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Who can take part in project 2 and how, or who took part",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 10
+    },
+    {
+      "id": "projects.project2.partners",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Partner organisations and funders for project 2, with permission to name them, or write none",
+      "format": "List of names",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 12
+    },
+    {
+      "id": "projects.project2.outcomes",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "What project 2 achieved or aims to achieve. Only verified figures",
+      "format": "2 to 4 sentences",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 13
+    },
+    {
+      "id": "projects.project2.body",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Full description of project 2: the need it responds to, what happens and who benefits",
+      "format": "200 to 400 words",
+      "owner": "charity",
+      "file": "src/content/projects/en/project-two.md",
+      "line": 17
+    },
+    {
+      "id": "projects.index.intro",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Short introduction to the charity projects and programmes",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/ui/en.yaml",
+      "line": 77
+    },
+    {
+      "id": "projects.index.description",
+      "type": "text",
+      "page": "Projects and programmes",
+      "need": "Search-result description of the projects page",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/ui/en.yaml",
+      "line": 78
+    },
+    {
+      "id": "resources.category1.name",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Name of resource category 1, e.g. a topic or a type such as reports or toolkits",
+      "format": "1 to 3 words",
+      "owner": "charity",
+      "file": "src/content/categories/en/category-1.yaml",
+      "line": 1
+    },
+    {
+      "id": "resources.category1.description",
+      "type": "text",
+      "page": "Resource library",
+      "need": "One-sentence description of what is in category 1",
+      "format": "Up to 25 words",
+      "owner": "charity",
+      "file": "src/content/categories/en/category-1.yaml",
+      "line": 2
+    },
+    {
+      "id": "resources.category2.name",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Name of resource category 2, e.g. a topic or a type such as reports or toolkits",
+      "format": "1 to 3 words",
+      "owner": "charity",
+      "file": "src/content/categories/en/category-2.yaml",
+      "line": 1
+    },
+    {
+      "id": "resources.category2.description",
+      "type": "text",
+      "page": "Resource library",
+      "need": "One-sentence description of what is in category 2",
+      "format": "Up to 25 words",
+      "owner": "charity",
+      "file": "src/content/categories/en/category-2.yaml",
+      "line": 2
+    },
+    {
+      "id": "resources.largeReport.title",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Title of the resource as printed on the document",
+      "format": "Up to 15 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 2
+    },
+    {
+      "id": "resources.largeReport.description",
+      "type": "text",
+      "page": "Resource library",
+      "need": "What the resource is, who it is for and what it covers",
+      "format": "1 to 3 sentences, up to 50 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 4
+    },
+    {
+      "id": "resources.largeReport.fileSize",
+      "type": "text",
+      "page": "Resource library",
+      "need": "File size of the download, e.g. 4.2 MB",
+      "format": "Number and unit",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 7
+    },
+    {
+      "id": "resources.largeReport.fileUrl",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Link to the file in external storage, set when the file is uploaded",
+      "format": "URL",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 8
+    },
+    {
+      "id": "resources.largeReport.published",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Date the resource was published",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 10
+    },
+    {
+      "id": "resources.largeReport.cover",
+      "type": "image",
+      "page": "Resource library",
+      "need": "Front cover of the document, exported as an image",
+      "format": "800 × 1131 px (A4 portrait)",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 12
+    },
+    {
+      "id": "resources.largeReport.cover.alt",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Alt text for the cover image, usually the document title",
+      "format": "1 sentence",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 13
+    },
+    {
+      "id": "resources.largeReport.body",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Optional longer summary of the large report: key findings or contents list",
+      "format": "100 to 250 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-large-report.md",
+      "line": 16
+    },
+    {
+      "id": "resources.resource1.title",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Title of the resource as printed on the document",
+      "format": "Up to 15 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-one.md",
+      "line": 2
+    },
+    {
+      "id": "resources.resource1.description",
+      "type": "text",
+      "page": "Resource library",
+      "need": "What the resource is, who it is for and what it covers",
+      "format": "1 to 3 sentences, up to 50 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-one.md",
+      "line": 4
+    },
+    {
+      "id": "resources.resource1.fileSize",
+      "type": "text",
+      "page": "Resource library",
+      "need": "File size of the download, e.g. 4.2 MB",
+      "format": "Number and unit",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-one.md",
+      "line": 7
+    },
+    {
+      "id": "resources.resource1.fileUrl",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Link to the file in external storage, set when the file is uploaded",
+      "format": "URL",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-one.md",
+      "line": 8
+    },
+    {
+      "id": "resources.resource1.published",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Date the resource was published",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-one.md",
+      "line": 10
+    },
+    {
+      "id": "resources.resource1.cover",
+      "type": "image",
+      "page": "Resource library",
+      "need": "Front cover of the document, exported as an image",
+      "format": "800 × 1131 px (A4 portrait)",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-one.md",
+      "line": 12
+    },
+    {
+      "id": "resources.resource1.cover.alt",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Alt text for the cover image, usually the document title",
+      "format": "1 sentence",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-one.md",
+      "line": 13
+    },
+    {
+      "id": "resources.resource2.title",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Title of the resource as printed on the document",
+      "format": "Up to 15 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-two.md",
+      "line": 2
+    },
+    {
+      "id": "resources.resource2.description",
+      "type": "text",
+      "page": "Resource library",
+      "need": "What the resource is, who it is for and what it covers",
+      "format": "1 to 3 sentences, up to 50 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-two.md",
+      "line": 4
+    },
+    {
+      "id": "resources.resource2.fileSize",
+      "type": "text",
+      "page": "Resource library",
+      "need": "File size of the download, e.g. 4.2 MB",
+      "format": "Number and unit",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-two.md",
+      "line": 7
+    },
+    {
+      "id": "resources.resource2.fileUrl",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Link to the file in external storage, set when the file is uploaded",
+      "format": "URL",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-two.md",
+      "line": 8
+    },
+    {
+      "id": "resources.resource2.published",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Date the resource was published",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-two.md",
+      "line": 10
+    },
+    {
+      "id": "resources.resource2.cover",
+      "type": "image",
+      "page": "Resource library",
+      "need": "Front cover of the document, exported as an image",
+      "format": "800 × 1131 px (A4 portrait)",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-two.md",
+      "line": 12
+    },
+    {
+      "id": "resources.resource2.cover.alt",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Alt text for the cover image, usually the document title",
+      "format": "1 sentence",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-two.md",
+      "line": 13
+    },
+    {
+      "id": "resources.index.intro",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Short introduction to the resource library: what is in it and who it is for",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/ui/en.yaml",
+      "line": 79
+    },
+    {
+      "id": "resources.index.description",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Search-result description of the resource library",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/ui/en.yaml",
+      "line": 80
+    },
+    {
+      "id": "youth.seo.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Search-result description of the youth programme",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 5
+    },
+    {
+      "id": "youth.tagline",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Catchy one-line hook for young people, in their language",
+      "format": "Up to 12 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 7
+    },
+    {
+      "id": "youth.heroImage",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Bright illustration or consented group photo for the youth programme. No identifiable young people without consent",
+      "format": "1600 × 900 px",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 9
+    },
+    {
+      "id": "youth.heroImage.alt",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Alt text for the youth programme hero image",
+      "format": "1 sentence",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 10
+    },
+    {
+      "id": "youth.overview",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Overview of the programme: what it is, what participants do and why it matters",
+      "format": "80 to 120 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 11
+    },
+    {
+      "id": "youth.objective1",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "First programme objective",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 22
+    },
+    {
+      "id": "youth.objective2",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Second programme objective",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 23
+    },
+    {
+      "id": "youth.objective3",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Third programme objective",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 24
+    },
+    {
+      "id": "youth.whoFor.text",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Who the programme is for, written for young people",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 26
+    },
+    {
+      "id": "youth.whoFor.eligibility",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Practical eligibility: area, school year, any cost (or that it is free), places available",
+      "format": "Short list or 2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 27
+    },
+    {
+      "id": "youth.workshop1.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What happens in this workshop, written for young people",
+      "format": "2 to 3 sentences, up to 60 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 30
+    },
+    {
+      "id": "youth.workshop1.when",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "When and where this workshop takes place, or say dates to be confirmed",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 32
+    },
+    {
+      "id": "youth.workshop2.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What happens in this workshop, written for young people",
+      "format": "2 to 3 sentences, up to 60 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 34
+    },
+    {
+      "id": "youth.workshop2.when",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "When and where this workshop takes place, or say dates to be confirmed",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 36
+    },
+    {
+      "id": "youth.workshop3.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What happens in this workshop, written for young people",
+      "format": "2 to 3 sentences, up to 60 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 38
+    },
+    {
+      "id": "youth.workshop3.when",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "When and where this workshop takes place, or say dates to be confirmed",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 40
+    },
+    {
+      "id": "youth.workshop4.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What happens in this workshop, written for young people",
+      "format": "2 to 3 sentences, up to 60 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 42
+    },
+    {
+      "id": "youth.workshop4.when",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "When and where this workshop takes place, or say dates to be confirmed",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 44
+    },
+    {
+      "id": "youth.challenge1.title",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Title of community challenge 1",
+      "format": "Up to 8 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 46
+    },
+    {
+      "id": "youth.challenge1.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What participants do in community challenge 1",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 47
+    },
+    {
+      "id": "youth.challenge2.title",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Title of community challenge 2",
+      "format": "Up to 8 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 48
+    },
+    {
+      "id": "youth.challenge2.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What participants do in community challenge 2",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 49
+    },
+    {
+      "id": "youth.challenge3.title",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Title of community challenge 3",
+      "format": "Up to 8 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 50
+    },
+    {
+      "id": "youth.challenge3.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What participants do in community challenge 3",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 51
+    },
+    {
+      "id": "youth.challenge4.title",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Title of community challenge 4",
+      "format": "Up to 8 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 52
+    },
+    {
+      "id": "youth.challenge4.summary",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What participants do in community challenge 4",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 53
+    },
+    {
+      "id": "youth.skillsIntro",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Short intro to the eight skills and how participants show them",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 54
+    },
+    {
+      "id": "youth.skill.criticalThinking.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Critical thinking badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 57
+    },
+    {
+      "id": "youth.skill.criticalThinking.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Critical thinking badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 59
+    },
+    {
+      "id": "youth.skill.communication.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Communication badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 62
+    },
+    {
+      "id": "youth.skill.communication.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Communication badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 64
+    },
+    {
+      "id": "youth.skill.research.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Research badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 67
+    },
+    {
+      "id": "youth.skill.research.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Research badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 69
+    },
+    {
+      "id": "youth.skill.teamwork.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Teamwork badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 72
+    },
+    {
+      "id": "youth.skill.teamwork.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Teamwork badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 74
+    },
+    {
+      "id": "youth.skill.problemSolving.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Problem-solving badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 77
+    },
+    {
+      "id": "youth.skill.problemSolving.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Problem-solving badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 79
+    },
+    {
+      "id": "youth.skill.creativity.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Creativity badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 82
+    },
+    {
+      "id": "youth.skill.creativity.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Creativity badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 84
+    },
+    {
+      "id": "youth.skill.digitalLiteracy.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Digital literacy badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 87
+    },
+    {
+      "id": "youth.skill.digitalLiteracy.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Digital literacy badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 89
+    },
+    {
+      "id": "youth.skill.communityEngagement.description",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a participant can do to earn the Community engagement badge",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 92
+    },
+    {
+      "id": "youth.skill.communityEngagement.badge",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Community engagement badge design",
+      "format": "512 × 512 px, SVG or PNG",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 94
+    },
+    {
+      "id": "youth.portfolio.text",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What a digital portfolio is and how participants use it, written for young people",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 97
+    },
+    {
+      "id": "youth.badges.text",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "How badges work: earned by showing skills, not by attendance alone",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 99
+    },
+    {
+      "id": "youth.badges.howAwarded",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Who reviews evidence and awards badges, and how participants find out",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 100
+    },
+    {
+      "id": "youth.certificate.text",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What participants need to do to receive the completion certificate",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 102
+    },
+    {
+      "id": "youth.certificate.preview",
+      "type": "image",
+      "page": "Youth Skills Programme",
+      "need": "Preview of the completion certificate template with a fictional name",
+      "format": "1600 × 1131 px (A4 landscape)",
+      "owner": "designer",
+      "file": "src/content/youth/en.yaml",
+      "line": 104
+    },
+    {
+      "id": "youth.parents.text",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Information for parents and carers: what the programme involves, time commitment, cost and support",
+      "format": "80 to 120 words",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 107
+    },
+    {
+      "id": "youth.parents.consent",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "What consent is needed from parents or carers and how it is collected",
+      "format": "2 to 4 sentences",
+      "owner": "safeguarding",
+      "file": "src/content/youth/en.yaml",
+      "line": 108
+    },
+    {
+      "id": "youth.parents.contact",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Who parents and carers should contact with questions",
+      "format": "Name or role and email address",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 109
+    },
+    {
+      "id": "youth.register.text",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "How to register or enquire about a place",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 111
+    },
+    {
+      "id": "youth.register.deadline",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Registration deadline or start date, or say rolling registration",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 112
+    },
+    {
+      "id": "youth.register.buttonUrl",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Link to the registration or enquiry form, or a mailto email link",
+      "format": "URL",
+      "owner": "charity",
+      "file": "src/content/youth/en.yaml",
+      "line": 114
+    },
+    {
+      "id": "youth.safeguarding.text",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "How the charity keeps young people safe on the programme and online",
+      "format": "80 to 120 words",
+      "owner": "safeguarding",
+      "file": "src/content/youth/en.yaml",
+      "line": 116
+    },
+    {
+      "id": "youth.safeguarding.dsl",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Role title and contact email of the Designated Safeguarding Lead. A role inbox is better than a personal address",
+      "format": "Role and email address",
+      "owner": "safeguarding",
+      "file": "src/content/youth/en.yaml",
+      "line": 117
+    },
+    {
+      "id": "youth.safeguarding.reportConcern",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "How a young person, parent or member of the public can report a concern",
+      "format": "2 to 3 sentences",
+      "owner": "safeguarding",
+      "file": "src/content/youth/en.yaml",
+      "line": 118
+    },
+    {
+      "id": "youth.safeguarding.privacy",
+      "type": "text",
+      "page": "Youth Skills Programme",
+      "need": "Summary of how participant evidence is collected, used, stored and deleted, and the retention period",
+      "format": "60 to 100 words",
+      "owner": "safeguarding",
+      "file": "src/content/youth/en.yaml",
+      "line": 119
+    },
+    {
+      "id": "portfolio.intro",
+      "type": "text",
+      "page": "Portfolio access",
+      "need": "Friendly intro for participants explaining what their portfolio is for",
+      "format": "2 to 3 sentences",
+      "owner": "charity",
+      "file": "src/content/portfolio/en.yaml",
+      "line": 7
+    },
+    {
+      "id": "portfolio.steps.signIn",
+      "type": "text",
+      "page": "Portfolio access",
+      "need": "How participants sign in to Padlet, depending on the access setup chosen",
+      "format": "1 to 2 sentences",
+      "owner": "designer",
+      "file": "src/content/portfolio/en.yaml",
+      "line": 12
+    },
+    {
+      "id": "portfolio.distribution",
+      "type": "text",
+      "page": "Portfolio access",
+      "need": "How and when staff give participants their link, e.g. at the first workshop or by email to a parent or carer",
+      "format": "1 to 2 sentences",
+      "owner": "safeguarding",
+      "file": "src/content/portfolio/en.yaml",
+      "line": 17
+    },
+    {
+      "id": "portfolio.lostLink",
+      "type": "text",
+      "page": "Portfolio access",
+      "need": "What a participant should do if they lose their link or cannot get in",
+      "format": "1 to 2 sentences, with a contact",
+      "owner": "charity",
+      "file": "src/content/portfolio/en.yaml",
+      "line": 18
+    },
+    {
+      "id": "portfolio.example.embedUrl",
+      "type": "text",
+      "page": "Portfolio access",
+      "need": "Embed link for the anonymised example Padlet, which must contain only fictional content",
+      "format": "URL",
+      "owner": "designer",
+      "file": "src/content/portfolio/en.yaml",
+      "line": 35
+    },
+    {
+      "id": "portfolio.privacy",
+      "type": "text",
+      "page": "Portfolio access",
+      "need": "Short privacy note for participants: who can see their portfolio, what happens to it at the end of the programme, and when it is deleted",
+      "format": "2 to 4 sentences",
+      "owner": "safeguarding",
+      "file": "src/content/portfolio/en.yaml",
+      "line": 50
+    },
+    {
+      "id": "news.post1.title",
+      "type": "text",
+      "page": "News",
+      "need": "Headline for news post 1",
+      "format": "Up to 12 words",
+      "owner": "charity",
+      "file": "src/content/news/en/post-one.md",
+      "line": 2
+    },
+    {
+      "id": "news.post1.date",
+      "type": "text",
+      "page": "News",
+      "need": "Publication date for news post 1",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/news/en/post-one.md",
+      "line": 4
+    },
+    {
+      "id": "news.post1.summary",
+      "type": "text",
+      "page": "News",
+      "need": "One-sentence summary of news post 1 for cards",
+      "format": "Up to 30 words",
+      "owner": "charity",
+      "file": "src/content/news/en/post-one.md",
+      "line": 5
+    },
+    {
+      "id": "news.post1.image",
+      "type": "image",
+      "page": "News",
+      "need": "Image for news post 1, with consent held for anyone pictured",
+      "format": "1200 × 675 px",
+      "owner": "charity",
+      "file": "src/content/news/en/post-one.md",
+      "line": 7
+    },
+    {
+      "id": "news.post1.image.alt",
+      "type": "text",
+      "page": "News",
+      "need": "Alt text for the news post 1 image",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/news/en/post-one.md",
+      "line": 8
+    },
+    {
+      "id": "news.post1.body",
+      "type": "text",
+      "page": "News",
+      "need": "Full text of news post 1",
+      "format": "150 to 400 words",
+      "owner": "charity",
+      "file": "src/content/news/en/post-one.md",
+      "line": 12
+    },
+    {
+      "id": "news.post2.title",
+      "type": "text",
+      "page": "News",
+      "need": "Headline for news post 2",
+      "format": "Up to 12 words",
+      "owner": "charity",
+      "file": "src/content/news/en/post-two.md",
+      "line": 2
+    },
+    {
+      "id": "news.post2.date",
+      "type": "text",
+      "page": "News",
+      "need": "Publication date for news post 2",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/news/en/post-two.md",
+      "line": 4
+    },
+    {
+      "id": "news.post2.summary",
+      "type": "text",
+      "page": "News",
+      "need": "One-sentence summary of news post 2 for cards",
+      "format": "Up to 30 words",
+      "owner": "charity",
+      "file": "src/content/news/en/post-two.md",
+      "line": 5
+    },
+    {
+      "id": "news.post2.image",
+      "type": "image",
+      "page": "News",
+      "need": "Image for news post 2, with consent held for anyone pictured",
+      "format": "1200 × 675 px",
+      "owner": "charity",
+      "file": "src/content/news/en/post-two.md",
+      "line": 7
+    },
+    {
+      "id": "news.post2.image.alt",
+      "type": "text",
+      "page": "News",
+      "need": "Alt text for the news post 2 image",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/news/en/post-two.md",
+      "line": 8
+    },
+    {
+      "id": "news.post2.body",
+      "type": "text",
+      "page": "News",
+      "need": "Full text of news post 2",
+      "format": "150 to 400 words",
+      "owner": "charity",
+      "file": "src/content/news/en/post-two.md",
+      "line": 12
+    },
+    {
+      "id": "news.index.intro",
+      "type": "text",
+      "page": "News",
+      "need": "Short introduction to the news section",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/ui/en.yaml",
+      "line": 81
+    },
+    {
+      "id": "news.index.description",
+      "type": "text",
+      "page": "News",
+      "need": "Search-result description of the news page",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/ui/en.yaml",
+      "line": 82
+    },
+    {
+      "id": "contact.seo.description",
+      "type": "text",
+      "page": "Contact",
+      "need": "Search-result description of the contact page",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/contact/en.yaml",
+      "line": 3
+    },
+    {
+      "id": "contact.intro",
+      "type": "text",
+      "page": "Contact",
+      "need": "Short welcome explaining what people can contact the charity about",
+      "format": "1 to 2 sentences",
+      "owner": "charity",
+      "file": "src/content/contact/en.yaml",
+      "line": 4
+    },
+    {
+      "id": "contact.responseTime",
+      "type": "text",
+      "page": "Contact",
+      "need": "How quickly people can expect a reply, e.g. within five working days",
+      "format": "Short phrase",
+      "owner": "charity",
+      "file": "src/content/contact/en.yaml",
+      "line": 6
+    },
+    {
+      "id": "contact.privacyNote",
+      "type": "text",
+      "page": "Contact",
+      "need": "One sentence on how contact form messages are used and stored, with a link to the privacy notice",
+      "format": "1 sentence",
+      "owner": "charity",
+      "file": "src/content/contact/en.yaml",
+      "line": 7
+    },
+    {
+      "id": "legal.privacy.description",
+      "type": "text",
+      "page": "Privacy notice",
+      "need": "Search-result description of the Privacy notice page",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/legal/en/privacy.md",
+      "line": 4
+    },
+    {
+      "id": "legal.privacy.lastUpdated",
+      "type": "text",
+      "page": "Privacy notice",
+      "need": "Date this page was last reviewed and approved",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/legal/en/privacy.md",
+      "line": 5
+    },
+    {
+      "id": "legal.privacy.body",
+      "type": "text",
+      "page": "Privacy notice",
+      "need": "The charity privacy notice: who the data controller is, what personal data is collected through the website, contact form and youth programme, the lawful basis, who it is shared with including third-party platforms such as Padlet and the form provider, retention periods and individual rights",
+      "format": "Full notice, usually 600 to 1200 words",
+      "owner": "charity",
+      "file": "src/content/legal/en/privacy.md",
+      "line": 9
+    },
+    {
+      "id": "legal.cookies.description",
+      "type": "text",
+      "page": "Cookie notice",
+      "need": "Search-result description of the Cookie notice page",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/legal/en/cookies.md",
+      "line": 4
+    },
+    {
+      "id": "legal.cookies.lastUpdated",
+      "type": "text",
+      "page": "Cookie notice",
+      "need": "Date this page was last reviewed and approved",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/legal/en/cookies.md",
+      "line": 5
+    },
+    {
+      "id": "legal.cookies.body",
+      "type": "text",
+      "page": "Cookie notice",
+      "need": "The cookie notice. The site is designed to set no cookies; confirm the wording and update it if analytics or embeds are added later",
+      "format": "100 to 250 words",
+      "owner": "charity",
+      "file": "src/content/legal/en/cookies.md",
+      "line": 9
+    },
+    {
+      "id": "legal.accessibility.description",
+      "type": "text",
+      "page": "Accessibility statement",
+      "need": "Search-result description of the Accessibility statement page",
+      "format": "140 to 160 characters",
+      "owner": "charity",
+      "file": "src/content/legal/en/accessibility.md",
+      "line": 4
+    },
+    {
+      "id": "legal.accessibility.lastUpdated",
+      "type": "text",
+      "page": "Accessibility statement",
+      "need": "Date this page was last reviewed and approved",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/legal/en/accessibility.md",
+      "line": 5
+    },
+    {
+      "id": "legal.accessibility.body",
+      "type": "text",
+      "page": "Accessibility statement",
+      "need": "Accessibility statement: the standard aimed for (WCAG 2.2 AA), known issues, how to request content in another format, and how to report a problem",
+      "format": "300 to 600 words",
+      "owner": "charity",
+      "file": "src/content/legal/en/accessibility.md",
+      "line": 9
+    },
+    {
+      "id": "legal.safeguarding.description",
+      "type": "text",
+      "page": "Safeguarding",
+      "need": "Search-result description of the Safeguarding page",
+      "format": "140 to 160 characters",
+      "owner": "safeguarding",
+      "file": "src/content/legal/en/safeguarding.md",
+      "line": 4
+    },
+    {
+      "id": "legal.safeguarding.lastUpdated",
+      "type": "text",
+      "page": "Safeguarding",
+      "need": "Date this page was last reviewed and approved",
+      "format": "Date",
+      "owner": "safeguarding",
+      "file": "src/content/legal/en/safeguarding.md",
+      "line": 5
+    },
+    {
+      "id": "legal.safeguarding.body",
+      "type": "text",
+      "page": "Safeguarding",
+      "need": "Safeguarding summary for the public: the charity commitment to keeping children and young people safe, and how to raise a concern",
+      "format": "150 to 300 words",
+      "owner": "safeguarding",
+      "file": "src/content/legal/en/safeguarding.md",
+      "line": 9
+    },
+    {
+      "id": "legal.safeguarding.reportConcern",
+      "type": "text",
+      "page": "Safeguarding",
+      "need": "How to report a safeguarding concern, including the Designated Safeguarding Lead contact and what to do in an emergency",
+      "format": "2 to 4 sentences",
+      "owner": "safeguarding",
+      "file": "src/content/legal/en/safeguarding.md",
+      "line": 11
+    }
+  ]
+}

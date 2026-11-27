@@ -1,0 +1,29 @@
+{
+  "name": "charity-website",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Charity website: Astro static site with a Git-based CMS.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "todo": "node scripts/todo.mjs",
+    "check:launch": "node scripts/check-launch.mjs",
+    "check:a11y": "node scripts/check-a11y.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright-core": "^1.65.1",
+    "yaml": "^2.9.1"
+  }
+}

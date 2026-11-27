@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Cards from '../components/Cards.astro';
+import { getUi, getLocalised, type Lang } from '../lib/site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ui = await getUi(lang);
+const all = (await getLocalised('projects', lang)).sort((a, b) => a.data.order - b.data.order);
+const groups = [
+  { id: 'current', title: ui.currentProjects, items: all.filter((p) => p.data.status === 'current') },
+  { id: 'previous', title: ui.previousProjects, items: all.filter((p) => p.data.status === 'previous') },
+].filter((g) => g.items.length);
+---
+<BaseLayout title={ui.navProjects} description={ui.projectsDescription} lang={lang}>
+  <PageHeader title={ui.navProjects} intro={ui.projectsIntro} />
+  <div class="container">
+    {groups.map((g) => (
+      <section class="section" aria-labelledby={`projects-${g.id}`}>
+        <h2 id={`projects-${g.id}`}>{g.title}</h2>
+        <Cards lang={lang} items={g.items.map((entry) => ({ type: 'project' as const, entry }))} />
+      </section>
+    ))}
+  </div>
+</BaseLayout>

@@ -1,0 +1,7 @@
+seo:
+  title: "Contact us"
+  description: "{{TODO:contact.seo.description | Search-result description of the contact page | 140 to 160 characters | charity}}"
+intro: "{{TODO:contact.intro | Short welcome explaining what people can contact the charity about | 1 to 2 sentences | charity}}"
+formIntro: "Send us a message using this form and we'll reply by email."
+responseTime: "{{TODO:contact.responseTime | How quickly people can expect a reply, e.g. within five working days | Short phrase | charity}}"
+privacyNote: "{{TODO:contact.privacyNote | One sentence on how contact form messages are used and stored, with a link to the privacy notice | 1 sentence | charity}}"

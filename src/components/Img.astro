@@ -1,0 +1,29 @@
+---
+// Image with required alt text. If `src` is an {{IMG:...}} placeholder, shows a box
+// with the id, intended subject and recommended dimensions instead.
+import { asPlaceholder, findPlaceholders, plainText } from '../lib/todo.mjs';
+
+interface Props {
+  image?: { src: string; alt: string };
+  width?: number;
+  height?: number;
+  ratio?: string;
+  class?: string;
+  loading?: 'lazy' | 'eager';
+}
+const { image, width, height, ratio, class: cls, loading = 'lazy' } = Astro.props;
+const p = image ? asPlaceholder(image.src) : null;
+const altTodo = image ? findPlaceholders(image.alt)[0] : undefined;
+const style = ratio ? `aspect-ratio: ${ratio}` : undefined;
+---
+{image && (p ? (
+  <div class:list={['ph', 'ph--image', 'ph--block', 'img-ph', cls]} data-placeholder={p.id} data-owner={p.owner}>
+    <span class="ph__label">Image placeholder</span>
+    <code class="ph__id">{p.id}</code>
+    <span class="ph__need">Subject: {p.need}</span>
+    <span class="ph__need">Size: {p.format}. Owner: {p.owner}</span>
+    {altTodo && <span class="ph__need">Alt text needed: <code>{altTodo.id}</code></span>}
+  </div>
+) : (
+  <img src={image.src} alt={plainText(image.alt)} width={width} height={height} loading={loading} decoding="async" class={cls} style={style} />
+))}

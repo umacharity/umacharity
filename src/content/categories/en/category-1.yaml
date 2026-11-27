@@ -1,0 +1,3 @@
+name: "{{TODO:resources.category1.name | Name of resource category 1, e.g. a topic or a type such as reports or toolkits | 1 to 3 words | charity}}"
+description: "{{TODO:resources.category1.description | One-sentence description of what is in category 1 | Up to 25 words | charity}}"
+order: 1

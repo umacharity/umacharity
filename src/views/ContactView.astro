@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import T from '../components/T.astro';
+import ContactDetails from '../components/ContactDetails.astro';
+import Placeholder from '../components/Placeholder.astro';
+import { getPage, getUi, getSettings, isReal, type Lang } from '../lib/site';
+import { asPlaceholder } from '../lib/todo.mjs';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { data } = await getPage('contact', lang);
+const ui = await getUi(lang);
+const s = await getSettings();
+const endpoint = s.contactForm.endpoint;
+const formReady = isReal(endpoint);
+const endpointTodo = asPlaceholder(endpoint);
+const showCompany = !isReal(s.companyNumber) || s.companyNumber.trim().toLowerCase() !== 'none';
+---
+<BaseLayout title={data.seo.title} description={data.seo.description} lang={lang}>
+  <PageHeader title={ui.contactUs} intro={data.intro} />
+  <div class="container contact-layout section">
+    <section aria-labelledby="h-form">
+      <h2 id="h-form">{ui.sendMessage}</h2>
+      <p>{data.formIntro} <T value={data.responseTime} /></p>
+      {!formReady && (
+        <div class="notice">
+          <p>{ui.formNotReady}</p>
+          {endpointTodo && <Placeholder p={endpointTodo} />}
+        </div>
+      )}
+      <form class="contact-form" method="post" action={formReady ? endpoint : undefined}>
+        <fieldset disabled={!formReady}>
+          <legend class="visually-hidden">{ui.sendMessage}</legend>
+          <div class="field">
+            <label for="cf-name">{ui.formName} <span class="req">({ui.formRequired})</span></label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="cf-email">{ui.formEmail} <span class="req">({ui.formRequired})</span></label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="cf-message">{ui.formMessage} <span class="req">({ui.formRequired})</span></label>
+            <textarea id="cf-message" name="message" rows="6" required></textarea>
+          </div>
+          <!-- Spam trap: hidden from people, filled in by bots. -->
+          <div class="hp" aria-hidden="true">
+            <label for="cf-website">Leave this empty</label>
+            <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <p class="small"><T value={data.privacyNote} /></p>
+          <button class="button" type="submit">{ui.sendMessage}</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <aside class="info-panel" aria-labelledby="h-details">
+      <h2 id="h-details">{ui.emailUs}</h2>
+      <ContactDetails lang={lang} />
+      <h2>{ui.registeredAddressLabel}</h2>
+      <address><T value={s.registeredAddress} paragraphs /></address>
+      <h2>{ui.charityDetails}</h2>
+      <p>{ui.charityNumberLabel}: <T value={s.charityNumber} /></p>
+      {showCompany && <p>{ui.companyNumberLabel}: <T value={s.companyNumber} /></p>}
+    </aside>
+  </div>
+</BaseLayout>

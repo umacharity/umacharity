@@ -1,0 +1,119 @@
+# Youth Critical Thinking & Community Engagement Programme.
+# Workshop titles, evidence examples, the eight skills and the key facts come from the design brief.
+seo:
+  title: "Youth Skills Programme"
+  description: "{{TODO:youth.seo.description | Search-result description of the youth programme | 140 to 160 characters | charity}}"
+title: "Youth Critical Thinking & Community Engagement Programme"
+tagline: "{{TODO:youth.tagline | Catchy one-line hook for young people, in their language | Up to 12 words | charity}}"
+heroImage:
+  src: "{{IMG:youth.heroImage | Bright illustration or consented group photo for the youth programme. No identifiable young people without consent | 1600 × 900 px | designer}}"
+  alt: "{{TODO:youth.heroImage.alt | Alt text for the youth programme hero image | 1 sentence | designer}}"
+overview: "{{TODO:youth.overview | Overview of the programme: what it is, what participants do and why it matters | 80 to 120 words | charity}}"
+keyFacts:
+  - label: "Age"
+    value: "14 to 16"
+  - label: "Where"
+    value: "Wales"
+  - label: "Length"
+    value: "Eight-month pilot"
+  - label: "What you do"
+    value: "4 workshops and 4 community challenges"
+objectives:
+  - "{{TODO:youth.objective1 | First programme objective | 1 sentence | charity}}"
+  - "{{TODO:youth.objective2 | Second programme objective | 1 sentence | charity}}"
+  - "{{TODO:youth.objective3 | Third programme objective | 1 sentence | charity}}"
+whoFor:
+  text: "{{TODO:youth.whoFor.text | Who the programme is for, written for young people | 2 to 3 sentences | charity}}"
+  eligibility: "{{TODO:youth.whoFor.eligibility | Practical eligibility: area, school year, any cost (or that it is free), places available | Short list or 2 to 3 sentences | charity}}"
+workshops:
+  - title: "Media Literacy and Critical Thinking"
+    summary: "{{TODO:youth.workshop1.summary | What happens in this workshop, written for young people | 2 to 3 sentences, up to 60 words | charity}}"
+    evidenceExamples: "Activities analysing misinformation, comparing sources and explaining how information is evaluated."
+    when: "{{TODO:youth.workshop1.when | When and where this workshop takes place, or say dates to be confirmed | Short phrase | charity}}"
+  - title: "Community Stories and Communication"
+    summary: "{{TODO:youth.workshop2.summary | What happens in this workshop, written for young people | 2 to 3 sentences, up to 60 words | charity}}"
+    evidenceExamples: "Interview planning, approved storytelling activities, reflections and communication exercises."
+    when: "{{TODO:youth.workshop2.when | When and where this workshop takes place, or say dates to be confirmed | Short phrase | charity}}"
+  - title: "Community Investigation and Research"
+    summary: "{{TODO:youth.workshop3.summary | What happens in this workshop, written for young people | 2 to 3 sentences, up to 60 words | charity}}"
+    evidenceExamples: "Research questions, information gathering, findings and proposed solutions to local issues."
+    when: "{{TODO:youth.workshop3.when | When and where this workshop takes place, or say dates to be confirmed | Short phrase | charity}}"
+  - title: "Civic Action and Community Engagement"
+    summary: "{{TODO:youth.workshop4.summary | What happens in this workshop, written for young people | 2 to 3 sentences, up to 60 words | charity}}"
+    evidenceExamples: "Planning activities, teamwork, engagement with decision-makers and reflections on community action."
+    when: "{{TODO:youth.workshop4.when | When and where this workshop takes place, or say dates to be confirmed | Short phrase | charity}}"
+challenges:
+  - title: "{{TODO:youth.challenge1.title | Title of community challenge 1 | Up to 8 words | charity}}"
+    summary: "{{TODO:youth.challenge1.summary | What participants do in community challenge 1 | 2 to 3 sentences | charity}}"
+  - title: "{{TODO:youth.challenge2.title | Title of community challenge 2 | Up to 8 words | charity}}"
+    summary: "{{TODO:youth.challenge2.summary | What participants do in community challenge 2 | 2 to 3 sentences | charity}}"
+  - title: "{{TODO:youth.challenge3.title | Title of community challenge 3 | Up to 8 words | charity}}"
+    summary: "{{TODO:youth.challenge3.summary | What participants do in community challenge 3 | 2 to 3 sentences | charity}}"
+  - title: "{{TODO:youth.challenge4.title | Title of community challenge 4 | Up to 8 words | charity}}"
+    summary: "{{TODO:youth.challenge4.summary | What participants do in community challenge 4 | 2 to 3 sentences | charity}}"
+skillsIntro: "{{TODO:youth.skillsIntro | Short intro to the eight skills and how participants show them | 1 to 2 sentences | charity}}"
+skills:
+  - name: "Critical thinking"
+    description: "{{TODO:youth.skill.criticalThinking.description | What a participant can do to earn the Critical thinking badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.criticalThinking.badge | Critical thinking badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Critical thinking badge"
+  - name: "Communication"
+    description: "{{TODO:youth.skill.communication.description | What a participant can do to earn the Communication badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.communication.badge | Communication badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Communication badge"
+  - name: "Research"
+    description: "{{TODO:youth.skill.research.description | What a participant can do to earn the Research badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.research.badge | Research badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Research badge"
+  - name: "Teamwork"
+    description: "{{TODO:youth.skill.teamwork.description | What a participant can do to earn the Teamwork badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.teamwork.badge | Teamwork badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Teamwork badge"
+  - name: "Problem-solving"
+    description: "{{TODO:youth.skill.problemSolving.description | What a participant can do to earn the Problem-solving badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.problemSolving.badge | Problem-solving badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Problem-solving badge"
+  - name: "Creativity"
+    description: "{{TODO:youth.skill.creativity.description | What a participant can do to earn the Creativity badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.creativity.badge | Creativity badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Creativity badge"
+  - name: "Digital literacy"
+    description: "{{TODO:youth.skill.digitalLiteracy.description | What a participant can do to earn the Digital literacy badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.digitalLiteracy.badge | Digital literacy badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Digital literacy badge"
+  - name: "Community engagement"
+    description: "{{TODO:youth.skill.communityEngagement.description | What a participant can do to earn the Community engagement badge | 1 to 2 sentences | charity}}"
+    badge:
+      src: "{{IMG:youth.skill.communityEngagement.badge | Community engagement badge design | 512 × 512 px, SVG or PNG | designer}}"
+      alt: "Community engagement badge"
+portfolio:
+  text: "{{TODO:youth.portfolio.text | What a digital portfolio is and how participants use it, written for young people | 2 to 3 sentences | charity}}"
+badges:
+  text: "{{TODO:youth.badges.text | How badges work: earned by showing skills, not by attendance alone | 2 to 3 sentences | charity}}"
+  howAwarded: "{{TODO:youth.badges.howAwarded | Who reviews evidence and awards badges, and how participants find out | 1 to 2 sentences | charity}}"
+certificate:
+  text: "{{TODO:youth.certificate.text | What participants need to do to receive the completion certificate | 1 to 2 sentences | charity}}"
+  image:
+    src: "{{IMG:youth.certificate.preview | Preview of the completion certificate template with a fictional name | 1600 × 1131 px (A4 landscape) | designer}}"
+    alt: "Example completion certificate"
+parents:
+  text: "{{TODO:youth.parents.text | Information for parents and carers: what the programme involves, time commitment, cost and support | 80 to 120 words | charity}}"
+  consent: "{{TODO:youth.parents.consent | What consent is needed from parents or carers and how it is collected | 2 to 4 sentences | safeguarding}}"
+  contact: "{{TODO:youth.parents.contact | Who parents and carers should contact with questions | Name or role and email address | charity}}"
+register:
+  text: "{{TODO:youth.register.text | How to register or enquire about a place | 2 to 3 sentences | charity}}"
+  deadline: "{{TODO:youth.register.deadline | Registration deadline or start date, or say rolling registration | Short phrase | charity}}"
+  buttonLabel: "Register your interest"
+  buttonUrl: "{{TODO:youth.register.buttonUrl | Link to the registration or enquiry form, or a mailto email link | URL | charity}}"
+safeguarding:
+  text: "{{TODO:youth.safeguarding.text | How the charity keeps young people safe on the programme and online | 80 to 120 words | safeguarding}}"
+  dsl: "{{TODO:youth.safeguarding.dsl | Role title and contact email of the Designated Safeguarding Lead. A role inbox is better than a personal address | Role and email address | safeguarding}}"
+  reportConcern: "{{TODO:youth.safeguarding.reportConcern | How a young person, parent or member of the public can report a concern | 2 to 3 sentences | safeguarding}}"
+  privacy: "{{TODO:youth.safeguarding.privacy | Summary of how participant evidence is collected, used, stored and deleted, and the retention period | 60 to 100 words | safeguarding}}"

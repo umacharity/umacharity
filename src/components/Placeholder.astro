@@ -1,0 +1,25 @@
+---
+// A visible, dashed "content needed" box. It must never look like finished content.
+interface Props {
+  p: { kind: 'text' | 'image'; id: string; need: string; format: string; owner: string };
+  block?: boolean;
+  compact?: boolean;
+}
+const { p, block = false, compact = false } = Astro.props;
+const Tag = block ? 'div' : 'span';
+const isImage = p.kind === 'image';
+---
+<Tag
+  class:list={['ph', isImage ? 'ph--image' : 'ph--text', { 'ph--block': block, 'ph--compact': compact }]}
+  data-placeholder={p.id}
+  data-owner={p.owner}
+  title={compact ? `${p.need} (${p.format}, owner: ${p.owner})` : undefined}
+>
+  <span class="ph__label">{isImage ? 'Image placeholder' : 'Content needed'}</span>
+  <code class="ph__id">{p.id}</code>
+  {!compact && (
+    <span class="ph__need">
+      {isImage ? `Subject: ${p.need}. Size: ${p.format}. Owner: ${p.owner}` : `${p.need}. Format: ${p.format}. Owner: ${p.owner}`}
+    </span>
+  )}
+</Tag>

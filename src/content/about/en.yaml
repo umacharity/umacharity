@@ -1,0 +1,29 @@
+seo:
+  title: "About us"
+  description: "{{TODO:about.seo.description | Search-result description of the About page | 140 to 160 characters | charity}}"
+intro: "{{TODO:about.intro | Opening paragraph introducing the charity | 40 to 70 words | charity}}"
+image:
+  src: "{{IMG:about.image | Photo representing the charity, its people or its community. Consent held for anyone pictured | 1600 × 900 px | charity}}"
+  alt: "{{TODO:about.image.alt | Alt text for the About page photo | 1 sentence | charity}}"
+background: "{{TODO:about.background | Short history of the charity: when and why it was founded, and how it has developed | 120 to 200 words | charity}}"
+mission: "{{TODO:about.mission | The charity mission statement | 1 to 3 sentences | trustees}}"
+values:
+  - title: "{{TODO:about.value1.title | First charity value | 1 to 3 words | trustees}}"
+    description: "{{TODO:about.value1.description | What this value means in practice | 1 to 2 sentences | trustees}}"
+  - title: "{{TODO:about.value2.title | Second charity value | 1 to 3 words | trustees}}"
+    description: "{{TODO:about.value2.description | What this value means in practice | 1 to 2 sentences | trustees}}"
+  - title: "{{TODO:about.value3.title | Third charity value | 1 to 3 words | trustees}}"
+    description: "{{TODO:about.value3.description | What this value means in practice | 1 to 2 sentences | trustees}}"
+objectives:
+  - "{{TODO:about.objective1 | First charitable objective, as in the governing document or in plain English | 1 sentence | trustees}}"
+  - "{{TODO:about.objective2 | Second charitable objective | 1 sentence | trustees}}"
+  - "{{TODO:about.objective3 | Third charitable objective, or remove if there are only two | 1 sentence | trustees}}"
+expertise:
+  - title: "{{TODO:about.expertise1.title | First area of work or expertise | Up to 6 words | charity}}"
+    description: "{{TODO:about.expertise1.description | What the charity does in this area | 2 to 3 sentences | charity}}"
+  - title: "{{TODO:about.expertise2.title | Second area of work or expertise | Up to 6 words | charity}}"
+    description: "{{TODO:about.expertise2.description | What the charity does in this area | 2 to 3 sentences | charity}}"
+  - title: "{{TODO:about.expertise3.title | Third area of work or expertise | Up to 6 words | charity}}"
+    description: "{{TODO:about.expertise3.description | What the charity does in this area | 2 to 3 sentences | charity}}"
+teamIntro: "{{TODO:about.teamIntro | Short introduction to the staff team, or say if the charity is volunteer-run | 1 to 2 sentences | charity}}"
+trusteesIntro: "{{TODO:about.trusteesIntro | Short introduction to the board of trustees and how the charity is governed | 1 to 2 sentences | trustees}}"

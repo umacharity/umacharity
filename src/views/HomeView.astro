@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import T from '../components/T.astro';
+import Img from '../components/Img.astro';
+import Cards from '../components/Cards.astro';
+import ContactDetails from '../components/ContactDetails.astro';
+import { getPage, getUi, getLocalised, getBySlugs, localePath, dateValue, type Lang } from '../lib/site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { data } = await getPage('home', lang);
+const ui = await getUi(lang);
+const p = (path: string) => localePath(lang, path);
+
+const projects = await getBySlugs('projects', lang, data.featuredProjects);
+const resources = await getBySlugs('resources', lang, data.featuredResources);
+const news = (await getLocalised('news', lang))
+  .sort((a, b) => dateValue(b.data.date) - dateValue(a.data.date))
+  .slice(0, 3);
+---
+<BaseLayout title={data.seo.title} description={data.seo.description} lang={lang} ogImage={data.seo.ogImage}>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <h1 id="hero-title"><T value={data.hero.headline} /></h1>
+        <div class="hero__intro"><T value={data.hero.intro} paragraphs /></div>
+        <p class="button-row">
+          <a class="button" href={p('/resources/')}>{ui.navResources}</a>
+          <a class="button button--secondary" href={p('/youth-programme/')}>{ui.navYouth}</a>
+        </p>
+      </div>
+      <Img image={data.hero.image} ratio="16 / 9" class="hero__media" loading="eager" />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="mission-title">
+    <div class="container">
+      <h2 id="mission-title">{data.mission.heading}</h2>
+      <div class="lead"><T value={data.mission.summary} paragraphs /></div>
+      <ul class="feature-list" role="list">
+        {data.activities.map((a) => (
+          <li>
+            <h3><T value={a.title} compact /></h3>
+            <p><T value={a.description} /></p>
+          </li>
+        ))}
+      </ul>
+      <p><a href={p('/about/')}>{ui.navAbout}</a></p>
+    </div>
+  </section>
+
+  <section class="section section--split" aria-label="Main sections">
+    <div class="container split">
+      <article class="callout">
+        <h2>{data.resourcesCallout.heading}</h2>
+        <p><T value={data.resourcesCallout.text} /></p>
+        <p><a class="button" href={p('/resources/')}>{ui.viewAllResources}</a></p>
+      </article>
+      <article class="callout callout--youth">
+        <Img image={data.programmeCallout.image} ratio="3 / 2" />
+        <h2>{data.programmeCallout.heading}</h2>
+        <p><T value={data.programmeCallout.text} /></p>
+        <p><a class="button" href={p('/youth-programme/')}>{ui.navYouth}</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="featured-projects">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="featured-projects">{ui.featuredProjects}</h2>
+        <a href={p('/projects/')}>{ui.viewAllProjects}</a>
+      </div>
+      <Cards lang={lang} items={projects.map((entry) => ({ type: 'project' as const, entry }))} />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="featured-resources">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="featured-resources">{ui.featuredResources}</h2>
+        <a href={p('/resources/')}>{ui.viewAllResources}</a>
+      </div>
+      <Cards lang={lang} items={resources.map((entry) => ({ type: 'resource' as const, entry }))} />
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="latest-news">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="latest-news">{ui.latestNews}</h2>
+        <a href={p('/news/')}>{ui.viewAllNews}</a>
+      </div>
+      <Cards lang={lang} items={news.map((entry) => ({ type: 'news' as const, entry }))} />
+    </div>
+  </section>
+
+  <section class="contact-strip" aria-labelledby="contact-strip">
+    <div class="container contact-strip__inner">
+      <div>
+        <h2 id="contact-strip">{data.contactStrip.heading}</h2>
+        <p><T value={data.contactStrip.text} /></p>
+      </div>
+      <div>
+        <ContactDetails lang={lang} compact />
+        <p><a class="button button--light" href={p('/contact/')}>{ui.contactUs}</a></p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

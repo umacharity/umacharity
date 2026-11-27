@@ -1,0 +1,5 @@
+name: "{{TODO:team.trustee1.name | Name of a trustee, with their permission to appear | Full name | trustees}}"
+role: "{{TODO:team.trustee1.role | Role on the board, e.g. Chair, Treasurer or Trustee | Up to 4 words | trustees}}"
+group: "trustee"
+bio: "{{TODO:team.trustee1.bio | Short biography | 40 to 60 words | trustees}}"
+order: 1
