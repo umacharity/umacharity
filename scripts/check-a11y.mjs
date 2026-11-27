@@ -10,8 +10,10 @@ import { spawnSync } from 'node:child_process';
 import { chromium } from 'playwright-core';
 import { AxeBuilder } from '@axe-core/playwright';
 import { ROOT } from './lib/scan.mjs';
+import project from '../project.config.mjs';
 
 const DIST = path.join(ROOT, 'dist');
+const BASE = project.base;
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 const VIEWPORTS = [
   { name: 'desktop', width: 1280, height: 900 },
@@ -43,6 +45,8 @@ const pages = htmlPages(DIST);
 const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.xml': 'application/xml', '.txt': 'text/plain', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  // On github.io the site lives under /<repo>/; dist/ itself has no such folder.
+  if (BASE !== '/' && p.startsWith(BASE)) p = `/${p.slice(BASE.length)}`;
   if (p.endsWith('/')) p += 'index.html';
   const file = path.join(DIST, p);
   if (!file.startsWith(DIST) || !fs.existsSync(file)) {
@@ -72,7 +76,7 @@ for (const vp of VIEWPORTS) {
   const context = await browser.newContext({ viewport: { width: vp.width, height: vp.height } });
   for (const p of pages) {
     const page = await context.newPage();
-    await page.goto(base + p, { waitUntil: 'load' });
+    await page.goto(base + BASE.replace(/\/$/, '') + p, { waitUntil: 'load' });
     const result = await new AxeBuilder({ page }).withTags(TAGS).analyze();
     // Horizontal scrolling at 375px breaks WCAG 1.4.10 Reflow.
     const overflow = await page.evaluate(() => {

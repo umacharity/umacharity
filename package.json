@@ -11,7 +11,8 @@
     "check": "astro check",
     "todo": "node scripts/todo.mjs",
     "check:launch": "node scripts/check-launch.mjs",
-    "check:a11y": "node scripts/check-a11y.mjs"
+    "check:a11y": "node scripts/check-a11y.mjs",
+    "build:preview": "node scripts/preview.mjs"
   },
   "engines": {
     "node": ">=22"

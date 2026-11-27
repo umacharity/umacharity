@@ -1,6 +1,7 @@
 ---
 // Staff content editor (Sveltia CMS). Changes are saved as commits to the GitHub repo,
 // which triggers a rebuild on Cloudflare Pages. See DEPLOY.md, "CMS login".
+import { withBase } from '../../lib/site';
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -9,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <title>Content editor</title>
-    <link href="/admin/config.yml" type="application/yaml" rel="cms-config-url" />
+    <link href={withBase('/admin/config.yml')} type="application/yaml" rel="cms-config-url" />
   </head>
   <body>
     <script is:inline src="https://unpkg.com/@sveltia/cms@5.0.2/dist/sveltia-cms.js"></script>

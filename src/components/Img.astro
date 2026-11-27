@@ -2,6 +2,7 @@
 // Image with required alt text. If `src` is an {{IMG:...}} placeholder, shows a box
 // with the id, intended subject and recommended dimensions instead.
 import { asPlaceholder, findPlaceholders, plainText } from '../lib/todo.mjs';
+import { withBase } from '../lib/site';
 
 interface Props {
   image?: { src: string; alt: string };
@@ -25,5 +26,5 @@ const style = ratio ? `aspect-ratio: ${ratio}` : undefined;
     {altTodo && <span class="ph__need">Alt text needed: <code>{altTodo.id}</code></span>}
   </div>
 ) : (
-  <img src={image.src} alt={plainText(image.alt)} width={width} height={height} loading={loading} decoding="async" class={cls} style={style} />
+  <img src={withBase(image.src)} alt={plainText(image.alt)} width={width} height={height} loading={loading} decoding="async" class={cls} style={style} />
 ))}

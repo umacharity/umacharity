@@ -17,6 +17,9 @@ const { Content } = await render(entry);
 const fileReady = isReal(d.fileUrl);
 const urlTodo = asPlaceholder(d.fileUrl);
 const isPdf = d.format === 'PDF';
+// GitHub release files are always served as downloads, so browsers can't preview them inline.
+const servedAsDownload = fileReady && /(^|\.)github(usercontent)?\.com$/.test(new URL(d.fileUrl).hostname);
+const previewable = fileReady && !servedAsDownload;
 ---
 <BaseLayout title={d.title} description={d.description} lang={lang} ogImage={d.cover}>
   <article>
@@ -50,7 +53,7 @@ const isPdf = d.format === 'PDF';
 
     {isPdf && (
       <div class="container section">
-        {fileReady ? (
+        {servedAsDownload ? null : previewable ? (
           <details class="pdf-preview" data-pdf={d.fileUrl}>
             <summary>{ui.previewPdf}</summary>
             <div class="pdf-preview__frame" data-frame></div>

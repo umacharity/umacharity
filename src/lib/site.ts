@@ -5,9 +5,18 @@ export const LANGS = ['en'] as const;
 export type Lang = (typeof LANGS)[number];
 export const DEFAULT_LANG: Lang = 'en';
 
-/** Path for a page in a given language. English has no prefix. */
+/**
+ * Prefix a site-relative path ("/about/") with the base path, which is "/<repo>/"
+ * on github.io and "/" on a custom domain. Full URLs are returned unchanged.
+ */
+export function withBase(path: string): string {
+  if (!path.startsWith('/') || path.startsWith('//')) return path;
+  return `${import.meta.env.BASE_URL.replace(/\/$/, '')}${path}`;
+}
+
+/** Path for a page in a given language (English has no prefix), including the base path. */
 export function localePath(lang: Lang, path: string): string {
-  return lang === DEFAULT_LANG ? path : `/${lang}${path}`;
+  return withBase(lang === DEFAULT_LANG ? path : `/${lang}${path}`);
 }
 
 export async function getUi(lang: Lang) {

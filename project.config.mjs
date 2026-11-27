@@ -1,22 +1,45 @@
-// Single place for deployment settings that change at handover.
-// Nothing else in the repo should hard-code these values.
+// Single place for deployment settings. Nothing else in the repo names the repo,
+// owner or domain: everything is derived from the values below.
+
+// ---- Edit these -------------------------------------------------------------
+
+// The charity's GitHub repository, as "owner/name". The CMS saves edits here,
+// and the github.io address is worked out from it. check:launch fails until it's set.
+const repo = 'CHARITY-ORG/REPO-NAME';
+const branch = 'main';
+
+// Leave empty to publish at https://<owner>.github.io/<name>/.
+// At launch, set to the custom domain, e.g. 'www.example.org.uk'. The site then
+// moves to the domain root with no other changes (see DEPLOY.md, "Custom domain").
+const customDomain = '';
+
+// Optional: URL of an OAuth helper for "Sign in with GitHub" in the CMS.
+// Leave empty to use token sign-in (see DEPLOY.md, "CMS login options").
+const cmsAuthUrl = '';
+
+// Optional: base URL for large downloads, shown as a hint in the CMS, e.g.
+// 'https://github.com/<owner>/<files-repo>/releases/download/files'.
+const filesBaseUrl = '';
+
+// ---- Derived (don't edit) ---------------------------------------------------
+
+const [owner = '', name = ''] = repo.split('/');
+const userSite = name.toLowerCase() === `${owner.toLowerCase()}.github.io`;
+
 export default {
-  // Final public URL of the site. Change when the charity's domain is agreed.
-  // check:launch fails while this is still the example domain.
-  siteUrl: 'https://example.org',
+  repo,
+  branch,
+  customDomain,
+  cmsAuthUrl,
+  filesBaseUrl,
 
-  // The charity's GitHub repository, as "owner/name". The CMS saves edits here.
-  // This is the ONLY place the repo is named. Replace the placeholder with the
-  // real value, e.g. 'charity-org/charity-website'. check:launch fails until you do.
-  repo: 'CHARITY-ORG/REPO-NAME',
-  branch: 'main',
+  // Preview mode for sharing work in progress. ON only when the build runs with
+  // PREVIEW=true (set in .github/workflows/deploy.yml, or `npm run build:preview`).
+  // Adds a banner on every page, noindex/nofollow everywhere, robots.txt "Disallow: /",
+  // and removes /admin from the build. A plain `npm run build` is never a preview.
+  preview: process.env.PREVIEW === 'true',
 
-  // URL of the free OAuth helper (Cloudflare Worker) that lets staff log in
-  // to /admin with GitHub. Empty until it's deployed. See DEPLOY.md, "CMS login".
-  cmsAuthUrl: '',
-
-  // Public base URL of external file storage for large downloads
-  // (planned: a Cloudflare R2 bucket on a subdomain such as files.<domain>).
-  // Used only as a hint in the CMS. Each resource stores its own full fileUrl.
-  filesBaseUrl: '',
+  // Public origin and path prefix of the site.
+  siteUrl: customDomain ? `https://${customDomain}` : `https://${owner.toLowerCase()}.github.io`,
+  base: customDomain || userSite ? '/' : `/${name}/`,
 };

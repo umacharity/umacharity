@@ -81,9 +81,11 @@ for (const file of listFiles().filter((f) => f.endsWith('.astro'))) {
 }
 
 // 4. Deployment settings
-if (/example\.(org|com)/.test(project.siteUrl)) fail('Deployment settings', 'project.config.mjs: siteUrl is still the example domain');
 if (!/^[\w.-]+\/[\w.-]+$/.test(project.repo) || project.repo === 'CHARITY-ORG/REPO-NAME') fail('Deployment settings', 'project.config.mjs: repo is not set to the charity repository (owner/name)');
-if (!project.cmsAuthUrl) fail('Deployment settings', 'project.config.mjs: cmsAuthUrl is empty, so staff cannot log in to /admin on the live site');
+if (!project.customDomain) fail('Deployment settings', 'project.config.mjs: customDomain is empty, so the site would launch on the github.io address');
+if (project.preview) fail('Deployment settings', 'PREVIEW is on. Set PREVIEW to false in .github/workflows/deploy.yml for the live site');
+const workflow = fs.readFileSync(path.join(ROOT, '.github/workflows/deploy.yml'), 'utf8');
+if (/^\s*PREVIEW:\s*['"]?true/m.test(workflow)) fail('Deployment settings', '.github/workflows/deploy.yml still builds with PREVIEW: true (banner and noindex on the live site)');
 
 // ---- Report ----
 const groups = Object.entries(failures);

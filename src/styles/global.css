@@ -411,3 +411,9 @@ address { font-style: normal; }
 .img-ph { min-width: 0; max-width: 100%; }
 .ph.person__photo { width: 100%; height: auto; min-height: 9rem; }
 .ph.badge-slot__art { max-width: 100%; }
+
+/* Preview builds only (PREVIEW=true). */
+.preview-banner {
+  background: #1c1f24; color: #ffffff; text-align: center;
+  font-size: var(--text-sm); font-weight: 600; padding: var(--space-1) var(--space-4);
+}

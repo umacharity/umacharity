@@ -225,8 +225,8 @@ export function buildCmsConfig() {
 
   return {
     backend,
-    site_url: project.siteUrl,
-    display_url: project.siteUrl,
+    site_url: project.siteUrl + project.base,
+    display_url: project.siteUrl + project.base,
     media_folder: 'public/uploads',
     public_folder: '/uploads',
     // Welsh later: add an `i18n` block here (structure: multiple_folders, locales: [en, cy]).

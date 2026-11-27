@@ -2,7 +2,8 @@
 
 Static website built with [Astro](https://astro.build). Staff edit content in a browser at `/admin`
 ([Sveltia CMS](https://github.com/sveltia/sveltia-cms)), and every save is a commit to this repo.
-Hosting is planned for Cloudflare Pages (free). See **[DEPLOY.md](DEPLOY.md)**. Nothing is deployed yet.
+Hosting is **GitHub Pages**: `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
+It currently builds in **preview mode** (banner, noindex, no `/admin`). See **[DEPLOY.md](DEPLOY.md)**.
 
 The design brief is in [BRIEF.md](BRIEF.md).
 
@@ -15,6 +16,7 @@ npm install
 npm run dev          # http://localhost:4321  (editor at /admin)
 npm run build        # builds static files into dist/
 npm run preview      # serves dist/ locally
+npm run build:preview  # build with the preview banner and noindex (as on GitHub Pages)
 ```
 
 ## Checks
@@ -40,7 +42,7 @@ placeholder shows as a dashed box with its id, so nothing unfinished can pass as
 ## Where things live
 
 ```
-project.config.mjs         The only place for site URL, repo (owner/name), CMS login URL
+project.config.mjs         The only place for the repo (owner/name), custom domain, CMS login URL
 decisions.yaml             Decisions for the charity (Welsh version, domain, email, Padlet plan…)
 src/content/               ALL editable content (YAML and Markdown). The CMS edits these files.
   settings/site.yaml       Charity name, number, address, emails, social links, logo
@@ -60,7 +62,7 @@ scripts/                   todo, check-launch, check-a11y
 
 - **Accessibility:** semantic landmarks, skip link, visible focus, 44 px targets, WCAG AA colour tokens, `prefers-reduced-motion`, and alt text required on every image (the schema rejects images without it).
 - **No cookies, no tracking, no third-party requests** on public pages (system fonts, no analytics).
-- **Large files** are links to external storage (R2). A resource's page address comes from its `slug` and never changes when the file is replaced.
+- **Large files** are links to external storage (GitHub Releases in a public `resources` repo). A resource's page address comes from its `slug` and never changes when the file is replaced.
 - **Padlet:** private participant Padlets are **never embedded**, because Padlet's embed requires login restrictions to be turned off. Participants get secure links from staff. Only an anonymised example Padlet with fictional content may be embedded on `/youth-programme/portfolio/`.
 
 ## Adding Welsh later
