@@ -29,7 +29,7 @@ funder:
     src: "/uploads/national-lottery-community-fund.png"
     alt: "The National Lottery Community Fund"
   projects:
-    - name: "Community Thinkers"
+    - name: "Youth Critical Thinking & Community Engagement Programme (Community Thinkers)"
       status: "current"
     - name: "Communities Organising for Racial Equity (CORE)"
       status: "previous"

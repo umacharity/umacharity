@@ -1,21 +1,21 @@
 {
-  "generated": "2026-11-30T11:27:33.982Z",
-  "total": 179,
+  "generated": "2026-11-30T12:07:36.298Z",
+  "total": 173,
   "images": 22,
   "byOwner": {
-    "charity": 116,
+    "charity": 113,
     "safeguarding": 12,
     "designer": 30,
-    "trustees": 21
+    "trustees": 18
   },
   "byPage": {
-    "Decisions": 10,
+    "Decisions": 6,
     "Site-wide (header, footer, contact details)": 11,
     "Home": 4,
     "About us": 20,
     "About us: team and trustees": 8,
     "Projects and programmes": 16,
-    "Resource library": 19,
+    "Resource library": 17,
     "Youth Skills Programme": 58,
     "Portfolio access": 6,
     "News": 10,
@@ -47,16 +47,6 @@
       "line": 11
     },
     {
-      "id": "decisions.branding",
-      "type": "text",
-      "page": "Decisions",
-      "need": "Do brand colours, a logo or fonts already exist? If yes, send the files or colour codes. If not, confirm the designer should propose some",
-      "format": "Yes with files, or no",
-      "owner": "charity",
-      "file": "decisions.yaml",
-      "line": 12
-    },
-    {
       "id": "decisions.socialAccounts",
       "type": "text",
       "page": "Decisions",
@@ -85,36 +75,6 @@
       "owner": "trustees",
       "file": "decisions.yaml",
       "line": 15
-    },
-    {
-      "id": "decisions.fundingGrant1",
-      "type": "text",
-      "page": "Decisions",
-      "need": "First National Lottery Community Fund grant: programme name, project it paid for, dates, whether it has ended, and whether the amount may be published",
-      "format": "Short list, taken from the award letter",
-      "owner": "trustees",
-      "file": "decisions.yaml",
-      "line": 16
-    },
-    {
-      "id": "decisions.fundingGrant2",
-      "type": "text",
-      "page": "Decisions",
-      "need": "Second National Lottery Community Fund grant: programme name, project it paid for, dates, whether it has ended, and whether the amount may be published",
-      "format": "Short list, taken from the award letter",
-      "owner": "trustees",
-      "file": "decisions.yaml",
-      "line": 17
-    },
-    {
-      "id": "decisions.fundingWording",
-      "type": "text",
-      "page": "Decisions",
-      "need": "Check both grant agreements for required acknowledgement wording, publicity rules, and whether a Welsh or bilingual logo is needed",
-      "format": "Wording and logo version, or none required",
-      "owner": "trustees",
-      "file": "decisions.yaml",
-      "line": 18
     },
     {
       "id": "language.choice",
@@ -564,7 +524,7 @@
       "format": "1200 × 800 px",
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
-      "line": 7
+      "line": 8
     },
     {
       "id": "projects.project1.image.alt",
@@ -574,7 +534,7 @@
       "format": "1 sentence",
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
-      "line": 8
+      "line": 9
     },
     {
       "id": "projects.project1.dates",
@@ -584,7 +544,7 @@
       "format": "Short phrase",
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
-      "line": 9
+      "line": 10
     },
     {
       "id": "projects.project1.participation",
@@ -594,7 +554,7 @@
       "format": "2 to 3 sentences",
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
-      "line": 10
+      "line": 11
     },
     {
       "id": "projects.project1.partners",
@@ -604,7 +564,7 @@
       "format": "List of names",
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
-      "line": 12
+      "line": 13
     },
     {
       "id": "projects.project1.outcomes",
@@ -614,7 +574,7 @@
       "format": "2 to 4 sentences",
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
-      "line": 13
+      "line": 14
     },
     {
       "id": "projects.project1.body",
@@ -624,7 +584,7 @@
       "format": "200 to 400 words",
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
-      "line": 17
+      "line": 18
     },
     {
       "id": "projects.project2.image",
@@ -717,86 +677,6 @@
       "line": 82
     },
     {
-      "id": "resources.largeReport.title",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Title of the resource as printed on the document",
-      "format": "Up to 15 words",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 2
-    },
-    {
-      "id": "resources.largeReport.description",
-      "type": "text",
-      "page": "Resource library",
-      "need": "What the resource is, who it is for and what it covers",
-      "format": "1 to 3 sentences, up to 50 words",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 4
-    },
-    {
-      "id": "resources.largeReport.fileSize",
-      "type": "text",
-      "page": "Resource library",
-      "need": "File size of the download, e.g. 4.2 MB",
-      "format": "Number and unit",
-      "owner": "designer",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 7
-    },
-    {
-      "id": "resources.largeReport.fileUrl",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Link to the file in external storage, set when the file is uploaded",
-      "format": "URL",
-      "owner": "designer",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 8
-    },
-    {
-      "id": "resources.largeReport.published",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Date the resource was published",
-      "format": "Date",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 10
-    },
-    {
-      "id": "resources.largeReport.cover",
-      "type": "image",
-      "page": "Resource library",
-      "need": "Front cover of the document, exported as an image",
-      "format": "800 × 1131 px (A4 portrait)",
-      "owner": "designer",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 12
-    },
-    {
-      "id": "resources.largeReport.cover.alt",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Alt text for the cover image, usually the document title",
-      "format": "1 sentence",
-      "owner": "designer",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 13
-    },
-    {
-      "id": "resources.largeReport.body",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Optional longer summary of the large report: key findings or contents list",
-      "format": "100 to 250 words",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-large-report.md",
-      "line": 16
-    },
-    {
       "id": "resources.resource1.fileSize",
       "type": "text",
       "page": "Resource library",
@@ -844,6 +724,66 @@
       "format": "1 sentence",
       "owner": "designer",
       "file": "src/content/resources/en/resource-one.md",
+      "line": 13
+    },
+    {
+      "id": "resources.resource3.description",
+      "type": "text",
+      "page": "Resource library",
+      "need": "What the resource is, who it is for and what it covers",
+      "format": "1 to 3 sentences, up to 50 words",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-three.md",
+      "line": 4
+    },
+    {
+      "id": "resources.resource3.fileSize",
+      "type": "text",
+      "page": "Resource library",
+      "need": "File size of the download, e.g. 4.2 MB",
+      "format": "Number and unit",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-three.md",
+      "line": 7
+    },
+    {
+      "id": "resources.resource3.fileUrl",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Link to the file in external storage, set when the file is uploaded",
+      "format": "URL",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-three.md",
+      "line": 8
+    },
+    {
+      "id": "resources.resource3.published",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Date the resource was published",
+      "format": "Date",
+      "owner": "charity",
+      "file": "src/content/resources/en/resource-three.md",
+      "line": 10
+    },
+    {
+      "id": "resources.resource3.cover",
+      "type": "image",
+      "page": "Resource library",
+      "need": "Front cover of the document, exported as an image",
+      "format": "800 × 1131 px (A4 portrait)",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-three.md",
+      "line": 12
+    },
+    {
+      "id": "resources.resource3.cover.alt",
+      "type": "text",
+      "page": "Resource library",
+      "need": "Alt text for the cover image, usually the document title",
+      "format": "1 sentence",
+      "owner": "designer",
+      "file": "src/content/resources/en/resource-three.md",
       "line": 13
     },
     {
