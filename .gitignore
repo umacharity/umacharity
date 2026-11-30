@@ -6,3 +6,8 @@ dist/
 .DS_Store
 Thumbs.db
 a11y-report.json
+
+# Private working notes: kept on the PC, not published
+BRIEF.md
+FOLLOW-UP.md
+COPY-BRIEF.md

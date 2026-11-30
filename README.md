@@ -5,7 +5,7 @@ Static website built with [Astro](https://astro.build). Staff edit content in a 
 Hosting is **GitHub Pages**: `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
 It currently builds in **preview mode** (banner, noindex, no `/admin`). See **[DEPLOY.md](DEPLOY.md)**.
 
-The design brief is in [BRIEF.md](BRIEF.md).
+The design brief is kept privately and is not in this repository.
 
 ## Run it
 
