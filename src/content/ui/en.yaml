@@ -76,7 +76,8 @@ aboutTrustees: "Trustees and governance"
 # Index page introductions
 projectsIntro: "{{TODO:projects.index.intro | Short introduction to the charity projects and programmes | 1 to 2 sentences | charity}}"
 projectsDescription: "{{TODO:projects.index.description | Search-result description of the projects page | 140 to 160 characters | charity}}"
-resourcesIntro: "{{TODO:resources.index.intro | Short introduction to the resource library: what is in it and who it is for | 1 to 2 sentences | charity}}"
+resourcesIntro: |-
+  Explore our educational resources, practical toolkits and publications, including our specialist anti-racism content developed under REAL (Racial Equity in All Learning). Our resources are designed to make knowledge accessible and support meaningful action.
 resourcesDescription: "{{TODO:resources.index.description | Search-result description of the resource library | 140 to 160 characters | charity}}"
 newsIntro: "{{TODO:news.index.intro | Short introduction to the news section | 1 sentence | charity}}"
 newsDescription: "{{TODO:news.index.description | Search-result description of the news page | 140 to 160 characters | charity}}"

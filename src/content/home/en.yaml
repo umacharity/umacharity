@@ -26,7 +26,8 @@ featuredResources:
   - resource-large-report
 resourcesCallout:
   heading: "Resource library"
-  text: "{{TODO:home.resourcesCallout.text | Sentence inviting visitors to browse the charity publications and resources | Up to 35 words | charity}}"
+  text: |-
+    Explore our growing collection of educational resources, including REAL’s anti-racism toolkits, designed to turn knowledge into practical action.
 programmeCallout:
   heading: "Youth Critical Thinking & Community Engagement Programme"
   text: "{{TODO:home.programmeCallout.text | Short invitation to the youth programme for young people aged 14 to 16 in Wales | Up to 40 words | charity}}"

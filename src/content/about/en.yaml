@@ -1,12 +1,25 @@
 seo:
   title: "About us"
   description: "{{TODO:about.seo.description | Search-result description of the About page | 140 to 160 characters | charity}}"
-intro: "{{TODO:about.intro | Opening paragraph introducing the charity | 40 to 70 words | charity}}"
+intro: |-
+  UMA Charity works at the intersection of racial equity, education and community development. We challenge systemic inequalities, widen access to opportunities and equip individuals, communities and organisations with the knowledge, skills and resources to create meaningful and sustainable change.
 image:
   src: "{{IMG:about.image | Photo representing the charity, its people or its community. Consent held for anyone pictured | 1600 × 900 px | charity}}"
   alt: "{{TODO:about.image.alt | Alt text for the About page photo | 1 sentence | charity}}"
-background: "{{TODO:about.background | Short history of the charity: when and why it was founded, and how it has developed | 120 to 200 words | charity}}"
-mission: "{{TODO:about.mission | The charity mission statement | 1 to 3 sentences | trustees}}"
+background: |-
+  UMA Charity was established to address the interconnected barriers that prevent individuals and communities from accessing opportunities, participating fully in society and influencing the decisions that affect their lives.
+
+  Our work is rooted in the belief that access to education, specialist knowledge and personal development should not be determined by financial circumstances or institutional privilege.
+
+  Through community programmes, specialist training, workshops and educational resources, we work to bridge the gap between understanding inequality and taking meaningful action to address it.
+
+  Our anti-racism educational content is developed under REAL (Racial Equity in All Learning), our specialist content and resource brand. Through REAL, we seek to democratise racial literacy by making anti-racist knowledge and practical tools accessible to individuals, communities and organisations.
+
+  With support from the National Lottery Community Fund, UMA has delivered anti-racism workshops and developed educational resources designed to strengthen community capacity and support sustainable organisational change.
+
+  Our wider work includes youth development, community empowerment and creating accessible pathways to learning and participation.
+mission: |-
+  Our mission is to advance equity and social justice by removing systemic barriers, democratising access to education and empowering communities to create sustainable change.
 values:
   - title: "{{TODO:about.value1.title | First charity value | 1 to 3 words | trustees}}"
     description: "{{TODO:about.value1.description | What this value means in practice | 1 to 2 sentences | trustees}}"

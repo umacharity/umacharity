@@ -1,21 +1,21 @@
 {
-  "generated": "2026-11-27T18:52:02.141Z",
-  "total": 216,
+  "generated": "2026-11-30T09:40:36.308Z",
+  "total": 213,
   "images": 23,
   "byOwner": {
-    "charity": 151,
+    "charity": 147,
     "safeguarding": 12,
     "designer": 32,
-    "trustees": 21
+    "trustees": 22
   },
   "byPage": {
-    "Decisions": 7,
-    "Site-wide (header, footer, contact details)": 18,
-    "Home": 17,
-    "About us": 23,
+    "Decisions": 10,
+    "Site-wide (header, footer, contact details)": 17,
+    "Home": 16,
+    "About us": 20,
     "About us: team and trustees": 8,
     "Projects and programmes": 20,
-    "Resource library": 28,
+    "Resource library": 27,
     "Youth Skills Programme": 58,
     "Portfolio access": 6,
     "News": 14,
@@ -87,6 +87,36 @@
       "line": 15
     },
     {
+      "id": "decisions.fundingGrant1",
+      "type": "text",
+      "page": "Decisions",
+      "need": "First National Lottery Community Fund grant: programme name, project it paid for, dates, whether it has ended, and whether the amount may be published",
+      "format": "Short list, taken from the award letter",
+      "owner": "trustees",
+      "file": "decisions.yaml",
+      "line": 16
+    },
+    {
+      "id": "decisions.fundingGrant2",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Second National Lottery Community Fund grant: programme name, project it paid for, dates, whether it has ended, and whether the amount may be published",
+      "format": "Short list, taken from the award letter",
+      "owner": "trustees",
+      "file": "decisions.yaml",
+      "line": 17
+    },
+    {
+      "id": "decisions.fundingWording",
+      "type": "text",
+      "page": "Decisions",
+      "need": "Check both grant agreements for required acknowledgement wording, publicity rules, and whether a Welsh or bilingual logo is needed",
+      "format": "Wording and logo version, or none required",
+      "owner": "trustees",
+      "file": "decisions.yaml",
+      "line": 18
+    },
+    {
       "id": "language.choice",
       "type": "text",
       "page": "Decisions",
@@ -95,16 +125,6 @@
       "owner": "trustees",
       "file": "decisions.yaml",
       "line": 7
-    },
-    {
-      "id": "site.charityName",
-      "type": "text",
-      "page": "Site-wide (header, footer, contact details)",
-      "need": "Charity name exactly as it should appear on the website",
-      "format": "Up to 80 characters",
-      "owner": "trustees",
-      "file": "src/content/settings/site.yaml",
-      "line": 3
     },
     {
       "id": "site.shortName",
@@ -397,16 +417,6 @@
       "line": 19
     },
     {
-      "id": "home.resourcesCallout.text",
-      "type": "text",
-      "page": "Home",
-      "need": "Sentence inviting visitors to browse the charity publications and resources",
-      "format": "Up to 35 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 29
-    },
-    {
       "id": "home.programmeCallout.text",
       "type": "text",
       "page": "Home",
@@ -414,7 +424,7 @@
       "format": "Up to 40 words",
       "owner": "charity",
       "file": "src/content/home/en.yaml",
-      "line": 32
+      "line": 33
     },
     {
       "id": "home.programmeCallout.image",
@@ -424,7 +434,7 @@
       "format": "1200 × 800 px",
       "owner": "designer",
       "file": "src/content/home/en.yaml",
-      "line": 34
+      "line": 35
     },
     {
       "id": "home.programmeCallout.image.alt",
@@ -434,7 +444,7 @@
       "format": "1 sentence",
       "owner": "designer",
       "file": "src/content/home/en.yaml",
-      "line": 35
+      "line": 36
     },
     {
       "id": "home.contactStrip.text",
@@ -444,7 +454,7 @@
       "format": "Up to 25 words",
       "owner": "charity",
       "file": "src/content/home/en.yaml",
-      "line": 38
+      "line": 39
     },
     {
       "id": "about.seo.description",
@@ -457,16 +467,6 @@
       "line": 3
     },
     {
-      "id": "about.intro",
-      "type": "text",
-      "page": "About us",
-      "need": "Opening paragraph introducing the charity",
-      "format": "40 to 70 words",
-      "owner": "charity",
-      "file": "src/content/about/en.yaml",
-      "line": 4
-    },
-    {
       "id": "about.image",
       "type": "image",
       "page": "About us",
@@ -474,7 +474,7 @@
       "format": "1600 × 900 px",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 6
+      "line": 7
     },
     {
       "id": "about.image.alt",
@@ -484,27 +484,7 @@
       "format": "1 sentence",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 7
-    },
-    {
-      "id": "about.background",
-      "type": "text",
-      "page": "About us",
-      "need": "Short history of the charity: when and why it was founded, and how it has developed",
-      "format": "120 to 200 words",
-      "owner": "charity",
-      "file": "src/content/about/en.yaml",
       "line": 8
-    },
-    {
-      "id": "about.mission",
-      "type": "text",
-      "page": "About us",
-      "need": "The charity mission statement",
-      "format": "1 to 3 sentences",
-      "owner": "trustees",
-      "file": "src/content/about/en.yaml",
-      "line": 9
     },
     {
       "id": "about.value1.title",
@@ -514,7 +494,7 @@
       "format": "1 to 3 words",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 11
+      "line": 24
     },
     {
       "id": "about.value1.description",
@@ -524,7 +504,7 @@
       "format": "1 to 2 sentences",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 12
+      "line": 25
     },
     {
       "id": "about.value2.title",
@@ -534,7 +514,7 @@
       "format": "1 to 3 words",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 13
+      "line": 26
     },
     {
       "id": "about.value2.description",
@@ -544,7 +524,7 @@
       "format": "1 to 2 sentences",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 14
+      "line": 27
     },
     {
       "id": "about.value3.title",
@@ -554,7 +534,7 @@
       "format": "1 to 3 words",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 15
+      "line": 28
     },
     {
       "id": "about.value3.description",
@@ -564,7 +544,7 @@
       "format": "1 to 2 sentences",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 16
+      "line": 29
     },
     {
       "id": "about.objective1",
@@ -574,7 +554,7 @@
       "format": "1 sentence",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 18
+      "line": 31
     },
     {
       "id": "about.objective2",
@@ -584,7 +564,7 @@
       "format": "1 sentence",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 19
+      "line": 32
     },
     {
       "id": "about.objective3",
@@ -594,7 +574,7 @@
       "format": "1 sentence",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 20
+      "line": 33
     },
     {
       "id": "about.expertise1.title",
@@ -604,7 +584,7 @@
       "format": "Up to 6 words",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 22
+      "line": 35
     },
     {
       "id": "about.expertise1.description",
@@ -614,7 +594,7 @@
       "format": "2 to 3 sentences",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 23
+      "line": 36
     },
     {
       "id": "about.expertise2.title",
@@ -624,7 +604,7 @@
       "format": "Up to 6 words",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 24
+      "line": 37
     },
     {
       "id": "about.expertise2.description",
@@ -634,7 +614,7 @@
       "format": "2 to 3 sentences",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 25
+      "line": 38
     },
     {
       "id": "about.expertise3.title",
@@ -644,7 +624,7 @@
       "format": "Up to 6 words",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 26
+      "line": 39
     },
     {
       "id": "about.expertise3.description",
@@ -654,7 +634,7 @@
       "format": "2 to 3 sentences",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 27
+      "line": 40
     },
     {
       "id": "about.teamIntro",
@@ -664,7 +644,7 @@
       "format": "1 to 2 sentences",
       "owner": "charity",
       "file": "src/content/about/en.yaml",
-      "line": 28
+      "line": 41
     },
     {
       "id": "about.trusteesIntro",
@@ -674,7 +654,7 @@
       "format": "1 to 2 sentences",
       "owner": "trustees",
       "file": "src/content/about/en.yaml",
-      "line": 29
+      "line": 42
     },
     {
       "id": "team.staff1.name",
@@ -1217,16 +1197,6 @@
       "line": 13
     },
     {
-      "id": "resources.index.intro",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Short introduction to the resource library: what is in it and who it is for",
-      "format": "1 to 2 sentences",
-      "owner": "charity",
-      "file": "src/content/ui/en.yaml",
-      "line": 79
-    },
-    {
       "id": "resources.index.description",
       "type": "text",
       "page": "Resource library",
@@ -1234,7 +1204,7 @@
       "format": "140 to 160 characters",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 80
+      "line": 81
     },
     {
       "id": "youth.seo.description",
@@ -2004,7 +1974,7 @@
       "format": "1 sentence",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 81
+      "line": 82
     },
     {
       "id": "news.index.description",
@@ -2014,7 +1984,7 @@
       "format": "140 to 160 characters",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 82
+      "line": 83
     },
     {
       "id": "contact.seo.description",

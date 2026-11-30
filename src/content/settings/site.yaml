@@ -1,6 +1,6 @@
 # Site-wide details shown in the header, footer and contact page.
 # Edit in the CMS under "Site settings".
-charityName: "{{TODO:site.charityName | Charity name exactly as it should appear on the website | Up to 80 characters | trustees}}"
+charityName: "UMA Charity"
 shortName: "{{TODO:site.shortName | Short name or abbreviation used in the header, if any | Up to 25 characters | charity}}"
 tagline: "{{TODO:site.tagline | One-line description of the charity for the footer and search results | Up to 120 characters | charity}}"
 charityNumber: "{{TODO:site.charityNumber | Registered charity number (Charity Commission for England and Wales) | Number | trustees}}"

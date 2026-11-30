@@ -5,7 +5,7 @@
 
 // The charity's GitHub repository, as "owner/name". The CMS saves edits here,
 // and the github.io address is worked out from it. check:launch fails until it's set.
-const repo = 'CHARITY-ORG/REPO-NAME';
+const repo = 'umacharity/umacharity';
 const branch = 'main';
 
 // Leave empty to publish at https://<owner>.github.io/<name>/.
