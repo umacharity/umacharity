@@ -23,6 +23,16 @@ safeguardingPolicyUrl: "{{TODO:site.safeguardingPolicyUrl | Link to the full saf
 logo:
   src: "/uploads/uma-logo.png"
   alt: "UMA Charity"
+funder:
+  name: "The National Lottery Community Fund"
+  logo:
+    src: "/uploads/national-lottery-community-fund.png"
+    alt: "The National Lottery Community Fund"
+  projects:
+    - name: "Community Thinkers"
+      status: "current"
+    - name: "Communities Organising for Racial Equity (CORE)"
+      status: "previous"
 defaultOgImage:
   src: "{{IMG:site.ogImage | Default sharing image shown when a page is shared on social media | 1200 × 630 px | designer}}"
   alt: "{{TODO:site.ogImage.alt | Alt text describing the default sharing image | 1 sentence | designer}}"

@@ -59,6 +59,11 @@ const settings = defineCollection({
     contactForm: z.object({ endpoint: urlOrPlaceholder }),
     safeguardingPolicyUrl: urlOrPlaceholder,
     logo: image,
+    funder: z.object({
+      name: z.string(),
+      logo: image,
+      projects: z.array(z.object({ name: z.string(), status: z.enum(['current', 'previous']) })),
+    }),
     defaultOgImage: image,
   }),
 });
@@ -184,6 +189,7 @@ const projects = defineCollection({
     title: z.string(),
     slug: z.string(),
     status: z.enum(['current', 'previous']),
+    showFunderLogo: z.boolean().default(false),
     summary: z.string(),
     image,
     dates: z.string(),

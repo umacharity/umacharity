@@ -1,0 +1,9 @@
+---
+// Funder's logo on white. The official file already includes its required clear space,
+// so it must not be cropped, recoloured or shown narrower than 165 px.
+import Img from './Img.astro';
+
+interface Props { logo: { src: string; alt: string } }
+const { logo } = Astro.props;
+---
+<div class="funder-logo"><Img image={logo} width={2426} height={1186} /></div>

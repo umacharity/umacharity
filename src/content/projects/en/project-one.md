@@ -2,6 +2,7 @@
 title: "Youth Critical Thinking & Community Engagement Programme"
 slug: "project-one"
 status: "current"
+showFunderLogo: true
 summary: "An eight-month programme supporting young people aged 14 to 16 in Wales to develop transferable skills, explore real-world issues and become active contributors to their communities through workshops and practical challenges."
 image:
   src: "{{IMG:projects.project1.image | Photo or graphic for project 1, with consent held for anyone pictured | 1200 × 800 px | charity}}"

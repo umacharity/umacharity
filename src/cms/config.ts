@@ -72,6 +72,14 @@ const settingsFile = {
         obj('contactForm', 'Contact form', [url('endpoint', 'Form service endpoint')]),
         url('safeguardingPolicyUrl', 'Safeguarding policy link'),
         image('logo', 'Logo'),
+        obj('funder', 'Funder', [
+          str('name', 'Funder name'),
+          image('logo', 'Funder logo (official file, unchanged)'),
+          list('projects', 'Projects funded', [
+            str('name', 'Project name'),
+            select('status', 'Status', ['current', 'previous']),
+          ]),
+        ]),
         image('defaultOgImage', 'Default sharing image'),
       ],
     },
@@ -164,7 +172,8 @@ const slugField = (hint: string) =>
 
 const projects = folder('projects', 'Projects', 'Project', 'src/content/projects/en', [
   str('title', 'Title'), slugField('Used in the page address. Do not change after publishing.'),
-  select('status', 'Status', ['current', 'previous']), text('summary', 'Summary'), image('image', 'Image'),
+  select('status', 'Status', ['current', 'previous']), bool('showFunderLogo', 'Show the funder logo on this project'),
+  text('summary', 'Summary'), image('image', 'Image'),
   str('dates', 'Dates'), text('participation', 'Taking part'), strings('partners', 'Partners'),
   text('outcomes', 'Outcomes'), num('order', 'Display order', { default: 0 }), md('Full description'),
 ]);

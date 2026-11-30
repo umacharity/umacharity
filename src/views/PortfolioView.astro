@@ -5,14 +5,16 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import T from '../components/T.astro';
+import FunderLogo from '../components/FunderLogo.astro';
 import Placeholder from '../components/Placeholder.astro';
-import { getPage, getUi, localePath, isReal, type Lang } from '../lib/site';
+import { getPage, getSettings, getUi, localePath, isReal, type Lang } from '../lib/site';
 import { asPlaceholder } from '../lib/todo.mjs';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const { data } = await getPage('portfolio', lang);
 const ui = await getUi(lang);
+const { funder } = await getSettings();
 const embedTodo = asPlaceholder(data.example.embedUrl);
 ---
 <BaseLayout title={data.seo.title} description={data.seo.description} lang={lang} theme="youth">
@@ -79,6 +81,13 @@ const embedTodo = asPlaceholder(data.example.embedUrl);
       <h2 id="h-privacy">{ui.portfolioPrivacy}</h2>
       <T value={data.privacy} paragraphs />
       <p><a href={localePath(lang, '/privacy/')}>{ui.privacy}</a> · <a href={localePath(lang, '/youth-programme/')}>{ui.navYouth}</a></p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="funder-title">
+    <div class="container funder">
+      <FunderLogo logo={funder.logo} />
+      <h2 id="funder-title">{ui.supportedBy} {funder.name}</h2>
     </div>
   </section>
 </BaseLayout>

@@ -3,11 +3,13 @@ import { render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import T from '../components/T.astro';
 import Img from '../components/Img.astro';
-import { getUi, localePath, type Lang } from '../lib/site';
+import FunderLogo from '../components/FunderLogo.astro';
+import { getSettings, getUi, localePath, type Lang } from '../lib/site';
 
 interface Props { lang: Lang; entry: CollectionEntry<'projects'> }
 const { lang, entry } = Astro.props;
 const ui = await getUi(lang);
+const { funder } = await getSettings();
 const d = entry.data;
 const { Content } = await render(entry);
 ---
@@ -31,6 +33,12 @@ const { Content } = await render(entry);
         <ul>{d.partners.map((p) => <li><T value={p} /></li>)}</ul>
         <h2>{ui.outcomes}</h2>
         <T value={d.outcomes} paragraphs />
+        {d.showFunderLogo && (
+          <>
+            <h2>{d.status === 'current' ? ui.supportedBy : ui.wasSupportedBy} {funder.name}</h2>
+            <FunderLogo logo={funder.logo} />
+          </>
+        )}
       </aside>
     </div>
   </article>

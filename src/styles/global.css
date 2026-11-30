@@ -252,6 +252,12 @@ fieldset:disabled .button { opacity: 0.6; cursor: not-allowed; }
 .callout--youth .button { background: #8f3d0e; border-color: #8f3d0e; }
 .callout--youth .button:hover { background: #6f2e09; border-color: #6f2e09; }
 
+.funder { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); }
+.funder > :last-child { flex: 1 1 18rem; }
+.funder h2 { font-size: var(--text-xl); }
+.funder ul { margin: 0; }
+.funder-logo { background: #ffffff; border-radius: var(--radius); width: 18rem; max-width: 100%; min-width: 165px; }
+
 .contact-strip { background: var(--color-primary); color: var(--color-on-primary); padding-block: var(--space-7); }
 .contact-strip a:not(.button) { color: var(--color-on-primary); }
 .contact-strip__inner { display: grid; gap: var(--space-5); }

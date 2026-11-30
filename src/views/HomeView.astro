@@ -3,13 +3,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import T from '../components/T.astro';
 import Img from '../components/Img.astro';
 import Cards from '../components/Cards.astro';
+import FunderLogo from '../components/FunderLogo.astro';
 import ContactDetails from '../components/ContactDetails.astro';
-import { getPage, getUi, getLocalised, getBySlugs, localePath, dateValue, type Lang } from '../lib/site';
+import { getPage, getSettings, getUi, getLocalised, getBySlugs, localePath, dateValue, type Lang } from '../lib/site';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const { data } = await getPage('home', lang);
 const ui = await getUi(lang);
+const { funder } = await getSettings();
 const p = (path: string) => localePath(lang, path);
 
 const projects = await getBySlugs('projects', lang, data.featuredProjects);
@@ -92,6 +94,20 @@ const news = (await getLocalised('news', lang))
         <a href={p('/news/')}>{ui.viewAllNews}</a>
       </div>
       <Cards lang={lang} items={news.map((entry) => ({ type: 'news' as const, entry }))} />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="funder-title">
+    <div class="container funder">
+      <FunderLogo logo={funder.logo} />
+      <div>
+        <h2 id="funder-title">{ui.supportedBy} {funder.name}</h2>
+        <ul>
+          {funder.projects.map((f) => (
+            <li>{f.name} – {f.status === 'current' ? ui.statusCurrent : ui.statusPrevious}</li>
+          ))}
+        </ul>
+      </div>
     </div>
   </section>
 

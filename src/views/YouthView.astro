@@ -1,16 +1,18 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import T from '../components/T.astro';
+import FunderLogo from '../components/FunderLogo.astro';
 import Img from '../components/Img.astro';
 import BadgeGallery from '../components/BadgeGallery.astro';
 import Cards from '../components/Cards.astro';
 import LinkOrTodo from '../components/LinkOrTodo.astro';
-import { getPage, getUi, getLocalised, localePath, dateValue, type Lang } from '../lib/site';
+import { getPage, getSettings, getUi, getLocalised, localePath, dateValue, type Lang } from '../lib/site';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const { data } = await getPage('youth', lang);
 const ui = await getUi(lang);
+const { funder } = await getSettings();
 const updates = (await getLocalised('news', lang))
   .filter((n) => n.data.youthProgramme)
   .sort((a, b) => dateValue(b.data.date) - dateValue(a.data.date))
@@ -162,4 +164,11 @@ const toc = [
       </div>
     </section>
   )}
+
+  <section class="section" aria-labelledby="funder-title">
+    <div class="container funder">
+      <FunderLogo logo={funder.logo} />
+      <h2 id="funder-title">{ui.supportedBy} {funder.name}</h2>
+    </div>
+  </section>
 </BaseLayout>

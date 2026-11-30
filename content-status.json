@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T11:06:20.895Z",
+  "generated": "2026-11-30T11:27:33.982Z",
   "total": 179,
   "images": 22,
   "byOwner": {
@@ -224,7 +224,7 @@
       "format": "1200 × 630 px",
       "owner": "designer",
       "file": "src/content/settings/site.yaml",
-      "line": 27
+      "line": 37
     },
     {
       "id": "site.ogImage.alt",
@@ -234,7 +234,7 @@
       "format": "1 sentence",
       "owner": "designer",
       "file": "src/content/settings/site.yaml",
-      "line": 28
+      "line": 38
     },
     {
       "id": "home.hero.image",
@@ -634,7 +634,7 @@
       "format": "1200 × 800 px",
       "owner": "charity",
       "file": "src/content/projects/en/project-two.md",
-      "line": 7
+      "line": 8
     },
     {
       "id": "projects.project2.image.alt",
@@ -644,7 +644,7 @@
       "format": "1 sentence",
       "owner": "charity",
       "file": "src/content/projects/en/project-two.md",
-      "line": 8
+      "line": 9
     },
     {
       "id": "projects.project2.dates",
@@ -654,7 +654,7 @@
       "format": "Short phrase",
       "owner": "charity",
       "file": "src/content/projects/en/project-two.md",
-      "line": 9
+      "line": 10
     },
     {
       "id": "projects.project2.participation",
@@ -664,7 +664,7 @@
       "format": "2 to 3 sentences",
       "owner": "charity",
       "file": "src/content/projects/en/project-two.md",
-      "line": 10
+      "line": 11
     },
     {
       "id": "projects.project2.partners",
@@ -674,7 +674,7 @@
       "format": "List of names",
       "owner": "charity",
       "file": "src/content/projects/en/project-two.md",
-      "line": 12
+      "line": 13
     },
     {
       "id": "projects.project2.outcomes",
@@ -684,7 +684,7 @@
       "format": "2 to 4 sentences",
       "owner": "charity",
       "file": "src/content/projects/en/project-two.md",
-      "line": 13
+      "line": 14
     },
     {
       "id": "projects.project2.body",
@@ -694,7 +694,7 @@
       "format": "200 to 400 words",
       "owner": "charity",
       "file": "src/content/projects/en/project-two.md",
-      "line": 17
+      "line": 18
     },
     {
       "id": "projects.index.intro",
@@ -704,7 +704,7 @@
       "format": "1 to 2 sentences",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 77
+      "line": 81
     },
     {
       "id": "projects.index.description",
@@ -714,7 +714,7 @@
       "format": "140 to 160 characters",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 78
+      "line": 82
     },
     {
       "id": "resources.largeReport.title",
@@ -904,7 +904,7 @@
       "format": "140 to 160 characters",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 81
+      "line": 85
     },
     {
       "id": "youth.seo.description",
@@ -1634,7 +1634,7 @@
       "format": "1 sentence",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 82
+      "line": 86
     },
     {
       "id": "news.index.description",
@@ -1644,7 +1644,7 @@
       "format": "140 to 160 characters",
       "owner": "charity",
       "file": "src/content/ui/en.yaml",
-      "line": 83
+      "line": 87
     },
     {
       "id": "contact.seo.description",
