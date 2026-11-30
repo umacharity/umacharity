@@ -1,8 +1,8 @@
 ---
-title: "{{TODO:projects.project2.title | Name of project 2 | Up to 10 words | charity}}"
+title: "Communities Organising for Racial Equity (CORE)"
 slug: "project-two"
 status: "previous"
-summary: "{{TODO:projects.project2.summary | One- or two-sentence summary of project 2 for cards and search results | Up to 40 words | charity}}"
+summary: "Supported by The National Lottery Community Fund, this project brings together anti-racism training, community engagement and practical educational resources to strengthen racial literacy and support sustainable organisational change."
 image:
   src: "{{IMG:projects.project2.image | Photo or graphic for project 2, with consent held for anyone pictured | 1200 × 800 px | charity}}"
   alt: "{{TODO:projects.project2.image.alt | Alt text for the project 2 image | 1 sentence | charity}}"

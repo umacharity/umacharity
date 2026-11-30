@@ -1,3 +1,3 @@
-name: "{{TODO:resources.category2.name | Name of resource category 2, e.g. a topic or a type such as reports or toolkits | 1 to 3 words | charity}}"
-description: "{{TODO:resources.category2.description | One-sentence description of what is in category 2 | Up to 25 words | charity}}"
+name: "Practical Resources"
+description: "Accessible tools and activities to support racial literacy, critical reflection and the implementation of equitable practices."
 order: 2

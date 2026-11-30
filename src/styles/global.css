@@ -1,27 +1,31 @@
 /* ==========================================================================
-   Design tokens. Neutral placeholder palette and system fonts until the
-   charity's branding is agreed. Change values here, not in components.
+   Design tokens. Palette taken from the charity's logo (dark brown, rust, gold,
+   cream), with system fonts. Gold is decorative or a background for dark text,
+   never text on a light colour. Change values here, not in components.
    All text/background pairs below meet WCAG 2.2 AA contrast.
    ========================================================================== */
 :root {
   /* Colour */
-  --color-bg: #ffffff;
-  --color-surface: #f3f4f6;
-  --color-surface-strong: #e5e7eb;
-  --color-text: #1c1f24;
-  --color-muted: #4b5260;          /* 7.6:1 on white */
-  --color-border: #c9ced6;
-  --color-primary: #2b4466;        /* 10:1 with white text */
-  --color-primary-hover: #1d3150;
+  --color-bg: #fffdf8;
+  --color-surface: #faf2e0;
+  --color-surface-strong: #f0dfbc;
+  --color-text: #2b170b;
+  --color-muted: #65503f;
+  --color-border: #dccbad;
+  --color-primary: #4a2410;
+  --color-primary-hover: #33170a;
   --color-on-primary: #ffffff;
-  --color-accent: #2f6b5e;         /* 6:1 on white */
-  --color-link: #1f4f8a;           /* 8:1 on white */
-  --color-focus: #b4530a;          /* focus ring, 4.9:1 on white */
-  --color-notice-bg: #eef3fa;
-  --color-notice-border: #6d8fbd;
+  --color-accent: #a84d17;
+  --color-link: #8f3d0e;
+  --color-gold: #f0b23c;          /* with dark text, or decorative */
+  --color-dark: #2b170b;          /* footer, banner, dark labels */
+  --color-on-dark: #f6ecda;
+  --color-focus: #a84d17;
+  --color-notice-bg: #fff1d2;
+  --color-notice-border: #a84d17;
 
   /* Placeholder boxes: deliberately unfinished-looking */
-  --ph-bg: #fff6dc;
+  --ph-bg: #fff3a3;
   --ph-border: #8a5a00;
   --ph-text: #3b2900;
   --ph-image-bg: #eef0ff;
@@ -59,12 +63,12 @@
 
 /* Youth section: livelier, same structure and fonts, stays within the brand. */
 [data-theme="youth"] {
-  --color-primary: #4b2fa8;        /* 9.6:1 with white */
-  --color-primary-hover: #3a2287;
-  --color-accent: #0f6e63;
-  --color-surface: #f4f1ff;
-  --color-surface-strong: #e6e0ff;
-  --youth-highlight: #ffd84d;      /* used with dark text only */
+  --color-primary: #8f3d0e;
+  --color-primary-hover: #6f2e09;
+  --color-accent: #c9821b;
+  --color-surface: #fff1d2;
+  --color-surface-strong: #fbdca0;
+  --youth-highlight: var(--color-gold);
   --radius: 10px;
   --radius-lg: 20px;
 }
@@ -172,8 +176,8 @@ h1 .ph, h2 .ph, h3 .ph { font-size: 1rem; }
    ========================================================================== */
 .site-header { border-bottom: 1px solid var(--color-border); background: var(--color-bg); }
 .site-header__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); padding-block: var(--space-3); }
-.site-header__brand { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-text); text-decoration: none; font-weight: 700; }
-.brand-logo { max-height: 3rem; width: auto; }
+.site-header__brand { display: inline-flex; align-items: center; gap: var(--space-3); min-height: 44px; color: var(--color-text); text-decoration: none; font-weight: 700; }
+.brand-logo { height: 3.5rem; width: auto; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-1); }
 .site-nav a {
   display: block; padding: var(--space-2) var(--space-3); border-radius: var(--radius);
@@ -230,7 +234,7 @@ fieldset:disabled .button { opacity: 0.6; cursor: not-allowed; }
 .page-header__eyebrow { font-size: var(--text-sm); font-weight: 600; color: var(--color-muted); margin-bottom: var(--space-2); }
 .page-header__intro { font-size: var(--text-lg); max-width: var(--narrow); }
 
-.hero { padding-block: var(--space-7); background: var(--color-surface); }
+.hero { padding-block: var(--space-7); background: var(--color-surface); border-bottom: 6px solid var(--color-gold); }
 .hero__inner { display: grid; gap: var(--space-6); align-items: center; }
 @media (min-width: 56rem) { .hero__inner { grid-template-columns: 1fr 1fr; } }
 .hero__intro { font-size: var(--text-lg); }
@@ -244,8 +248,9 @@ fieldset:disabled .button { opacity: 0.6; cursor: not-allowed; }
 @media (min-width: 48rem) { .split { grid-template-columns: 1fr 1fr; } }
 .callout { background: var(--color-surface); border-radius: var(--radius-lg); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-2); }
 .callout > :last-child { margin-top: auto; }
-.callout--youth { background: #f4f1ff; }
-.callout--youth .button { background: #4b2fa8; border-color: #4b2fa8; }
+.callout--youth { background: #fff1d2; }
+.callout--youth .button { background: #8f3d0e; border-color: #8f3d0e; }
+.callout--youth .button:hover { background: #6f2e09; border-color: #6f2e09; }
 
 .contact-strip { background: var(--color-primary); color: var(--color-on-primary); padding-block: var(--space-7); }
 .contact-strip a:not(.button) { color: var(--color-on-primary); }
@@ -301,7 +306,7 @@ fieldset:disabled .button { opacity: 0.6; cursor: not-allowed; }
 .field label { font-weight: 600; }
 input, select, textarea {
   font: inherit; color: var(--color-text); background: var(--color-bg);
-  border: 2px solid #6b7280; border-radius: var(--radius);
+  border: 2px solid #7d6653; border-radius: var(--radius);
   padding: var(--space-2) var(--space-3); min-height: 44px; width: 100%;
 }
 textarea { resize: vertical; }
@@ -337,7 +342,7 @@ address { font-style: normal; }
    Youth section
    ========================================================================== */
 .youth-hero {
-  background: linear-gradient(135deg, #f4f1ff 0%, #e6e0ff 55%, #fff4c7 100%);
+  background: linear-gradient(135deg, #fff1d2 0%, #fbdca0 60%, #f7c766 100%);
   padding-block: var(--space-7);
 }
 .youth-hero__inner { display: grid; gap: var(--space-6); align-items: center; }
@@ -359,7 +364,7 @@ address { font-style: normal; }
 .step-card { position: relative; background: var(--color-bg); border: 2px solid var(--color-surface-strong); border-radius: var(--radius-lg); padding: var(--space-6) var(--space-5) var(--space-5); }
 .step-card__num {
   display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; margin-bottom: var(--space-3);
-  border-radius: 50%; background: var(--youth-highlight, var(--color-surface-strong)); color: #1c1f24; font-weight: 800; font-size: var(--text-lg);
+  border-radius: 50%; background: var(--youth-highlight, var(--color-surface-strong)); color: var(--color-text); font-weight: 800; font-size: var(--text-lg);
 }
 .step-cards--challenge .step-card__num { background: var(--color-primary); color: var(--color-on-primary); }
 .step-card__evidence { font-size: var(--text-sm); }
@@ -378,12 +383,12 @@ address { font-style: normal; }
 
 .register-panel { background: var(--color-primary); color: var(--color-on-primary); }
 .register-panel a:not(.button) { color: var(--color-on-primary); }
-.register-panel .button { background: var(--youth-highlight, #fff); color: #1c1f24; border-color: var(--youth-highlight, #fff); }
-.register-panel .button:hover { background: #ffe680; }
-.register-panel :focus-visible { outline-color: #ffd84d; }
+.register-panel .button { background: var(--youth-highlight, #fff); color: var(--color-text); border-color: var(--youth-highlight, #fff); }
+.register-panel .button:hover { background: #f7c766; }
+.register-panel :focus-visible { outline-color: var(--color-gold); }
 
 .example-label {
-  display: inline-block; background: #1c1f24; color: #fff; font-size: 0.75rem; font-weight: 700;
+  display: inline-block; background: var(--color-dark); color: #fff; font-size: 0.75rem; font-weight: 700;
   letter-spacing: 0.06em; text-transform: uppercase; padding: 0.1em 0.6em; border-radius: 4px; vertical-align: middle;
 }
 .card--example { border: 2px dashed var(--color-primary); }
@@ -395,16 +400,16 @@ address { font-style: normal; }
 /* ==========================================================================
    Footer
    ========================================================================== */
-.site-footer { background: #1c1f24; color: #e8eaee; margin-top: var(--space-7); padding-top: var(--space-7); }
+.site-footer { border-top: 6px solid var(--color-gold); background: var(--color-dark); color: var(--color-on-dark); margin-top: var(--space-7); padding-top: var(--space-7); }
 .site-footer a { color: #ffffff; }
 .site-footer ul { list-style: none; padding: 0; }
 .site-footer li { margin-bottom: var(--space-2); }
 .site-footer__grid { display: grid; gap: var(--space-6); grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
 .site-footer__heading { font-size: var(--text-base); text-transform: uppercase; letter-spacing: 0.05em; color: #ffffff; }
-.site-footer__legal { border-top: 1px solid #3c424c; margin-top: var(--space-6); padding-block: var(--space-5); font-size: var(--text-sm); }
+.site-footer__legal { border-top: 1px solid #5a4231; margin-top: var(--space-6); padding-block: var(--space-5); font-size: var(--text-sm); }
 .site-footer__legal p { margin-bottom: var(--space-2); }
-.site-footer :focus-visible { outline-color: #ffb36b; }
-.contact-strip :focus-visible { outline-color: #ffd84d; }
+.site-footer :focus-visible { outline-color: var(--color-gold); }
+.contact-strip :focus-visible { outline-color: var(--color-gold); }
 
 /* Image placeholders: text always wraps inside the box, and the box grows taller rather than wider. */
 .ph--block > * { width: 100%; }
@@ -414,6 +419,6 @@ address { font-style: normal; }
 
 /* Preview builds only (PREVIEW=true). */
 .preview-banner {
-  background: #1c1f24; color: #ffffff; text-align: center;
+  background: var(--color-dark); color: #ffffff; text-align: center;
   font-size: var(--text-sm); font-weight: 600; padding: var(--space-1) var(--space-4);
 }

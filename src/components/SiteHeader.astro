@@ -26,7 +26,11 @@ const shortName = asPlaceholder(settings.shortName) ? settings.charityName : set
       {logoIsPlaceholder ? (
         <span class="brand-text"><T value={shortName} compact /></span>
       ) : (
-        <Img image={settings.logo} class="brand-logo" loading="eager" />
+        <>
+          <Img image={settings.logo} width={56} height={56} class="brand-logo" loading="eager" />
+          {/* Hidden from screen readers: the logo's alt text already gives the name. */}
+          <span class="brand-text" aria-hidden="true"><T value={settings.charityName} compact /></span>
+        </>
       )}
       <span class="visually-hidden"> {ui.navHome}</span>
     </a>

@@ -1,22 +1,22 @@
 seo:
   title: "Home"
-  description: "{{TODO:home.seo.description | Search-result description of the charity | 140 to 160 characters | charity}}"
+  description: "UMA Charity advances racial equity through anti-racism education, accessible resources, community development, specialist training and youth programmes."
 hero:
-  headline: "{{TODO:home.hero.headline | Main homepage headline saying what the charity does | Up to 12 words | charity}}"
-  intro: "{{TODO:home.hero.intro | Short introduction to the charity: what it does and who for | 2 to 3 sentences, up to 60 words | charity}}"
+  headline: "Breaking barriers. Building equity. Empowering communities."
+  intro: "UMA Charity works to challenge systemic inequality and widen access to education, knowledge and opportunities. Through specialist training, community programmes and accessible educational resources, we equip individuals, young people and organisations with the knowledge, skills and confidence to challenge inequality and create lasting change."
   image:
     src: "{{IMG:home.hero.image | Main homepage photo showing the charity at work, with consent held for anyone pictured | 1600 × 900 px, landscape | charity}}"
     alt: "{{TODO:home.hero.image.alt | Alt text describing the homepage photo | 1 sentence | charity}}"
 mission:
   heading: "Our mission"
-  summary: "{{TODO:home.mission.summary | Summary of the charity mission and main activities | 50 to 80 words | charity}}"
+  summary: "We believe that access to knowledge, education and opportunities should not be determined by a person’s background or circumstances. Our mission is to challenge the systemic barriers that sustain inequality and empower communities to shape meaningful change. Through anti-racism education, practical resources, community engagement and youth development, we work to strengthen individual and collective capacity, promote racial equity and build a more just and inclusive society."
 activities:
-  - title: "{{TODO:home.activity1.title | Name of the first main area of activity | Up to 6 words | charity}}"
-    description: "{{TODO:home.activity1.description | One-sentence description of that activity | Up to 30 words | charity}}"
-  - title: "{{TODO:home.activity2.title | Name of the second main area of activity | Up to 6 words | charity}}"
-    description: "{{TODO:home.activity2.description | One-sentence description of that activity | Up to 30 words | charity}}"
-  - title: "{{TODO:home.activity3.title | Name of the third main area of activity | Up to 6 words | charity}}"
-    description: "{{TODO:home.activity3.description | One-sentence description of that activity | Up to 30 words | charity}}"
+  - title: "Anti-Racism Education and Resources"
+    description: "We deliver specialist anti-racism training and develop accessible educational content through REAL, our resource brand, to strengthen racial literacy and support systemic change."
+  - title: "Community and Organisational Development"
+    description: "We support communities and organisations to identify barriers, strengthen equitable practices and develop the knowledge and capacity needed to address systemic inequality."
+  - title: "Youth Empowerment and Skills Development"
+    description: "We create opportunities for young people to develop critical thinking, transferable skills and confidence, empowering them to become active contributors to their communities."
 featuredProjects:
   - project-one
   - project-two
@@ -26,14 +26,13 @@ featuredResources:
   - resource-large-report
 resourcesCallout:
   heading: "Resource library"
-  text: |-
-    Explore our growing collection of educational resources, including REAL’s anti-racism toolkits, designed to turn knowledge into practical action.
+  text: "Explore REAL, our specialist anti-racism resource collection, designed to democratise racial literacy and equip communities and organisations with practical tools to challenge inequality."
 programmeCallout:
   heading: "Youth Critical Thinking & Community Engagement Programme"
-  text: "{{TODO:home.programmeCallout.text | Short invitation to the youth programme for young people aged 14 to 16 in Wales | Up to 40 words | charity}}"
+  text: "Aged 14 to 16 and living in Wales? Explore real-world issues, develop new skills, challenge ideas and make a difference in your community through eight months of interactive workshops and practical community challenges."
   image:
     src: "{{IMG:home.programmeCallout.image | Illustration or consented photo for the youth programme panel. No identifiable young people without consent | 1200 × 800 px | designer}}"
     alt: "{{TODO:home.programmeCallout.image.alt | Alt text for the youth programme image | 1 sentence | designer}}"
 contactStrip:
   heading: "Get in touch"
-  text: "{{TODO:home.contactStrip.text | One sentence inviting people to contact the charity, e.g. for partnerships or questions | Up to 25 words | charity}}"
+  text: "Interested in working with us, accessing our resources, participating in our programmes or exploring partnership opportunities? We would love to hear from you."

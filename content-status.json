@@ -1,24 +1,24 @@
 {
-  "generated": "2026-11-30T09:40:36.308Z",
-  "total": 213,
-  "images": 23,
+  "generated": "2026-11-30T11:06:20.895Z",
+  "total": 179,
+  "images": 22,
   "byOwner": {
-    "charity": 147,
+    "charity": 116,
     "safeguarding": 12,
-    "designer": 32,
-    "trustees": 22
+    "designer": 30,
+    "trustees": 21
   },
   "byPage": {
     "Decisions": 10,
-    "Site-wide (header, footer, contact details)": 17,
-    "Home": 16,
+    "Site-wide (header, footer, contact details)": 11,
+    "Home": 4,
     "About us": 20,
     "About us: team and trustees": 8,
-    "Projects and programmes": 20,
-    "Resource library": 27,
+    "Projects and programmes": 16,
+    "Resource library": 19,
     "Youth Skills Programme": 58,
     "Portfolio access": 6,
-    "News": 14,
+    "News": 10,
     "Contact": 4,
     "Privacy notice": 3,
     "Cookie notice": 3,
@@ -127,36 +127,6 @@
       "line": 7
     },
     {
-      "id": "site.shortName",
-      "type": "text",
-      "page": "Site-wide (header, footer, contact details)",
-      "need": "Short name or abbreviation used in the header, if any",
-      "format": "Up to 25 characters",
-      "owner": "charity",
-      "file": "src/content/settings/site.yaml",
-      "line": 4
-    },
-    {
-      "id": "site.tagline",
-      "type": "text",
-      "page": "Site-wide (header, footer, contact details)",
-      "need": "One-line description of the charity for the footer and search results",
-      "format": "Up to 120 characters",
-      "owner": "charity",
-      "file": "src/content/settings/site.yaml",
-      "line": 5
-    },
-    {
-      "id": "site.charityNumber",
-      "type": "text",
-      "page": "Site-wide (header, footer, contact details)",
-      "need": "Registered charity number (Charity Commission for England and Wales)",
-      "format": "Number",
-      "owner": "trustees",
-      "file": "src/content/settings/site.yaml",
-      "line": 6
-    },
-    {
       "id": "site.companyNumber",
       "type": "text",
       "page": "Site-wide (header, footer, contact details)",
@@ -175,16 +145,6 @@
       "owner": "trustees",
       "file": "src/content/settings/site.yaml",
       "line": 8
-    },
-    {
-      "id": "site.email.info",
-      "type": "text",
-      "page": "Site-wide (header, footer, contact details)",
-      "need": "General enquiries email address, e.g. info@ your domain",
-      "format": "Email address",
-      "owner": "charity",
-      "file": "src/content/settings/site.yaml",
-      "line": 11
     },
     {
       "id": "site.email.projects",
@@ -257,26 +217,6 @@
       "line": 22
     },
     {
-      "id": "site.logo",
-      "type": "image",
-      "page": "Site-wide (header, footer, contact details)",
-      "need": "Charity logo, horizontal version for the header",
-      "format": "SVG preferred, or PNG at least 600 px wide",
-      "owner": "designer",
-      "file": "src/content/settings/site.yaml",
-      "line": 24
-    },
-    {
-      "id": "site.logo.alt",
-      "type": "text",
-      "page": "Site-wide (header, footer, contact details)",
-      "need": "Alt text for the logo, usually the charity name",
-      "format": "Up to 80 characters",
-      "owner": "designer",
-      "file": "src/content/settings/site.yaml",
-      "line": 25
-    },
-    {
       "id": "site.ogImage",
       "type": "image",
       "page": "Site-wide (header, footer, contact details)",
@@ -295,36 +235,6 @@
       "owner": "designer",
       "file": "src/content/settings/site.yaml",
       "line": 28
-    },
-    {
-      "id": "home.seo.description",
-      "type": "text",
-      "page": "Home",
-      "need": "Search-result description of the charity",
-      "format": "140 to 160 characters",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 3
-    },
-    {
-      "id": "home.hero.headline",
-      "type": "text",
-      "page": "Home",
-      "need": "Main homepage headline saying what the charity does",
-      "format": "Up to 12 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 5
-    },
-    {
-      "id": "home.hero.intro",
-      "type": "text",
-      "page": "Home",
-      "need": "Short introduction to the charity: what it does and who for",
-      "format": "2 to 3 sentences, up to 60 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 6
     },
     {
       "id": "home.hero.image",
@@ -347,86 +257,6 @@
       "line": 9
     },
     {
-      "id": "home.mission.summary",
-      "type": "text",
-      "page": "Home",
-      "need": "Summary of the charity mission and main activities",
-      "format": "50 to 80 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 12
-    },
-    {
-      "id": "home.activity1.title",
-      "type": "text",
-      "page": "Home",
-      "need": "Name of the first main area of activity",
-      "format": "Up to 6 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 14
-    },
-    {
-      "id": "home.activity1.description",
-      "type": "text",
-      "page": "Home",
-      "need": "One-sentence description of that activity",
-      "format": "Up to 30 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 15
-    },
-    {
-      "id": "home.activity2.title",
-      "type": "text",
-      "page": "Home",
-      "need": "Name of the second main area of activity",
-      "format": "Up to 6 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 16
-    },
-    {
-      "id": "home.activity2.description",
-      "type": "text",
-      "page": "Home",
-      "need": "One-sentence description of that activity",
-      "format": "Up to 30 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 17
-    },
-    {
-      "id": "home.activity3.title",
-      "type": "text",
-      "page": "Home",
-      "need": "Name of the third main area of activity",
-      "format": "Up to 6 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 18
-    },
-    {
-      "id": "home.activity3.description",
-      "type": "text",
-      "page": "Home",
-      "need": "One-sentence description of that activity",
-      "format": "Up to 30 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 19
-    },
-    {
-      "id": "home.programmeCallout.text",
-      "type": "text",
-      "page": "Home",
-      "need": "Short invitation to the youth programme for young people aged 14 to 16 in Wales",
-      "format": "Up to 40 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 33
-    },
-    {
       "id": "home.programmeCallout.image",
       "type": "image",
       "page": "Home",
@@ -434,7 +264,7 @@
       "format": "1200 × 800 px",
       "owner": "designer",
       "file": "src/content/home/en.yaml",
-      "line": 35
+      "line": 34
     },
     {
       "id": "home.programmeCallout.image.alt",
@@ -444,17 +274,7 @@
       "format": "1 sentence",
       "owner": "designer",
       "file": "src/content/home/en.yaml",
-      "line": 36
-    },
-    {
-      "id": "home.contactStrip.text",
-      "type": "text",
-      "page": "Home",
-      "need": "One sentence inviting people to contact the charity, e.g. for partnerships or questions",
-      "format": "Up to 25 words",
-      "owner": "charity",
-      "file": "src/content/home/en.yaml",
-      "line": 39
+      "line": 35
     },
     {
       "id": "about.seo.description",
@@ -737,26 +557,6 @@
       "line": 4
     },
     {
-      "id": "projects.project1.title",
-      "type": "text",
-      "page": "Projects and programmes",
-      "need": "Name of project 1",
-      "format": "Up to 10 words",
-      "owner": "charity",
-      "file": "src/content/projects/en/project-one.md",
-      "line": 2
-    },
-    {
-      "id": "projects.project1.summary",
-      "type": "text",
-      "page": "Projects and programmes",
-      "need": "One- or two-sentence summary of project 1 for cards and search results",
-      "format": "Up to 40 words",
-      "owner": "charity",
-      "file": "src/content/projects/en/project-one.md",
-      "line": 5
-    },
-    {
       "id": "projects.project1.image",
       "type": "image",
       "page": "Projects and programmes",
@@ -825,26 +625,6 @@
       "owner": "charity",
       "file": "src/content/projects/en/project-one.md",
       "line": 17
-    },
-    {
-      "id": "projects.project2.title",
-      "type": "text",
-      "page": "Projects and programmes",
-      "need": "Name of project 2",
-      "format": "Up to 10 words",
-      "owner": "charity",
-      "file": "src/content/projects/en/project-two.md",
-      "line": 2
-    },
-    {
-      "id": "projects.project2.summary",
-      "type": "text",
-      "page": "Projects and programmes",
-      "need": "One- or two-sentence summary of project 2 for cards and search results",
-      "format": "Up to 40 words",
-      "owner": "charity",
-      "file": "src/content/projects/en/project-two.md",
-      "line": 5
     },
     {
       "id": "projects.project2.image",
@@ -937,46 +717,6 @@
       "line": 78
     },
     {
-      "id": "resources.category1.name",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Name of resource category 1, e.g. a topic or a type such as reports or toolkits",
-      "format": "1 to 3 words",
-      "owner": "charity",
-      "file": "src/content/categories/en/category-1.yaml",
-      "line": 1
-    },
-    {
-      "id": "resources.category1.description",
-      "type": "text",
-      "page": "Resource library",
-      "need": "One-sentence description of what is in category 1",
-      "format": "Up to 25 words",
-      "owner": "charity",
-      "file": "src/content/categories/en/category-1.yaml",
-      "line": 2
-    },
-    {
-      "id": "resources.category2.name",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Name of resource category 2, e.g. a topic or a type such as reports or toolkits",
-      "format": "1 to 3 words",
-      "owner": "charity",
-      "file": "src/content/categories/en/category-2.yaml",
-      "line": 1
-    },
-    {
-      "id": "resources.category2.description",
-      "type": "text",
-      "page": "Resource library",
-      "need": "One-sentence description of what is in category 2",
-      "format": "Up to 25 words",
-      "owner": "charity",
-      "file": "src/content/categories/en/category-2.yaml",
-      "line": 2
-    },
-    {
       "id": "resources.largeReport.title",
       "type": "text",
       "page": "Resource library",
@@ -1057,26 +797,6 @@
       "line": 16
     },
     {
-      "id": "resources.resource1.title",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Title of the resource as printed on the document",
-      "format": "Up to 15 words",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-one.md",
-      "line": 2
-    },
-    {
-      "id": "resources.resource1.description",
-      "type": "text",
-      "page": "Resource library",
-      "need": "What the resource is, who it is for and what it covers",
-      "format": "1 to 3 sentences, up to 50 words",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-one.md",
-      "line": 4
-    },
-    {
       "id": "resources.resource1.fileSize",
       "type": "text",
       "page": "Resource library",
@@ -1125,26 +845,6 @@
       "owner": "designer",
       "file": "src/content/resources/en/resource-one.md",
       "line": 13
-    },
-    {
-      "id": "resources.resource2.title",
-      "type": "text",
-      "page": "Resource library",
-      "need": "Title of the resource as printed on the document",
-      "format": "Up to 15 words",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-two.md",
-      "line": 2
-    },
-    {
-      "id": "resources.resource2.description",
-      "type": "text",
-      "page": "Resource library",
-      "need": "What the resource is, who it is for and what it covers",
-      "format": "1 to 3 sentences, up to 50 words",
-      "owner": "charity",
-      "file": "src/content/resources/en/resource-two.md",
-      "line": 4
     },
     {
       "id": "resources.resource2.fileSize",
@@ -1847,16 +1547,6 @@
       "line": 50
     },
     {
-      "id": "news.post1.title",
-      "type": "text",
-      "page": "News",
-      "need": "Headline for news post 1",
-      "format": "Up to 12 words",
-      "owner": "charity",
-      "file": "src/content/news/en/post-one.md",
-      "line": 2
-    },
-    {
       "id": "news.post1.date",
       "type": "text",
       "page": "News",
@@ -1865,16 +1555,6 @@
       "owner": "charity",
       "file": "src/content/news/en/post-one.md",
       "line": 4
-    },
-    {
-      "id": "news.post1.summary",
-      "type": "text",
-      "page": "News",
-      "need": "One-sentence summary of news post 1 for cards",
-      "format": "Up to 30 words",
-      "owner": "charity",
-      "file": "src/content/news/en/post-one.md",
-      "line": 5
     },
     {
       "id": "news.post1.image",
@@ -1907,16 +1587,6 @@
       "line": 12
     },
     {
-      "id": "news.post2.title",
-      "type": "text",
-      "page": "News",
-      "need": "Headline for news post 2",
-      "format": "Up to 12 words",
-      "owner": "charity",
-      "file": "src/content/news/en/post-two.md",
-      "line": 2
-    },
-    {
       "id": "news.post2.date",
       "type": "text",
       "page": "News",
@@ -1925,16 +1595,6 @@
       "owner": "charity",
       "file": "src/content/news/en/post-two.md",
       "line": 4
-    },
-    {
-      "id": "news.post2.summary",
-      "type": "text",
-      "page": "News",
-      "need": "One-sentence summary of news post 2 for cards",
-      "format": "Up to 30 words",
-      "owner": "charity",
-      "file": "src/content/news/en/post-two.md",
-      "line": 5
     },
     {
       "id": "news.post2.image",

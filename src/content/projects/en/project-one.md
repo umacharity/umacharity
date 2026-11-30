@@ -1,8 +1,8 @@
 ---
-title: "{{TODO:projects.project1.title | Name of project 1 | Up to 10 words | charity}}"
+title: "Youth Critical Thinking & Community Engagement Programme"
 slug: "project-one"
 status: "current"
-summary: "{{TODO:projects.project1.summary | One- or two-sentence summary of project 1 for cards and search results | Up to 40 words | charity}}"
+summary: "An eight-month programme supporting young people aged 14 to 16 in Wales to develop transferable skills, explore real-world issues and become active contributors to their communities through workshops and practical challenges."
 image:
   src: "{{IMG:projects.project1.image | Photo or graphic for project 1, with consent held for anyone pictured | 1200 × 800 px | charity}}"
   alt: "{{TODO:projects.project1.image.alt | Alt text for the project 1 image | 1 sentence | charity}}"

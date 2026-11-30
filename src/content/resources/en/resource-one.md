@@ -1,7 +1,7 @@
 ---
-title: "{{TODO:resources.resource1.title | Title of the resource as printed on the document | Up to 15 words | charity}}"
+title: "Data & Measuring Equity"
 slug: "resource-one"
-description: "{{TODO:resources.resource1.description | What the resource is, who it is for and what it covers | 1 to 3 sentences, up to 50 words | charity}}"
+description: "Using evidence to strengthen accountability, learning and structural change. This REAL toolkit supports organisations to collect and interpret meaningful data, identify inequalities and evaluate whether their commitments to racial equity translate into tangible outcomes."
 category: "category-1"
 format: "PDF"
 fileSize: "{{TODO:resources.resource1.fileSize | File size of the download, e.g. 4.2 MB | Number and unit | designer}}"

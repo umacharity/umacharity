@@ -1,8 +1,8 @@
 ---
-title: "{{TODO:news.post2.title | Headline for news post 2 | Up to 12 words | charity}}"
+title: "Introducing Our Youth Critical Thinking and Community Engagement Programme"
 slug: "post-two"
 date: "{{TODO:news.post2.date | Publication date for news post 2 | Date | charity}}"
-summary: "{{TODO:news.post2.summary | One-sentence summary of news post 2 for cards | Up to 30 words | charity}}"
+summary: "Our eight-month youth programme supports young people across Wales to develop essential skills, explore real-world challenges and turn their ideas into community action."
 image:
   src: "{{IMG:news.post2.image | Image for news post 2, with consent held for anyone pictured | 1200 × 675 px | charity}}"
   alt: "{{TODO:news.post2.image.alt | Alt text for the news post 2 image | 1 sentence | charity}}"

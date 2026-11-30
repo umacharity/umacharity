@@ -1,7 +1,7 @@
 ---
-title: "{{TODO:resources.resource2.title | Title of the resource as printed on the document | Up to 15 words | charity}}"
+title: "Equitable Programme Design Toolkit"
 slug: "resource-two"
-description: "{{TODO:resources.resource2.description | What the resource is, who it is for and what it covers | 1 to 3 sentences, up to 50 words | charity}}"
+description: "A practical toolkit supporting charities and community organisations to design programmes that distribute access, power and outcomes fairly. It encourages organisations to identify barriers and embed equity throughout programme planning, delivery and evaluation."
 category: "category-2"
 format: "Word"
 fileSize: "{{TODO:resources.resource2.fileSize | File size of the download, e.g. 4.2 MB | Number and unit | designer}}"
